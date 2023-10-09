@@ -51,3 +51,8 @@ you want to communicate with your instructor in course (Intro to Web Development
 # Reference
 
 - **Summary**
+
+| Step            | Additional Information                                      | 
+|-----------------|-------------------------------------------------------------|
+| Choose a course | Explore course catalogs, read descriptions, consider goals   |
+| Enter live chat | Access live chat platform, engage in real-time communication |
