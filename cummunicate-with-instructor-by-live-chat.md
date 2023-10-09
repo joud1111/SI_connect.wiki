@@ -14,6 +14,8 @@ communication with an instructor via chat allows you to:
 
 - **Example**
 
+you want to communicate with an instructor to ask questions and discuss course topics.
+
 # Task
 
 - **Summary**
