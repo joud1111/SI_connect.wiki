@@ -1,10 +1,3 @@
-# Concept
-
-- **Summary**
-
-- **Detailed overview** 
-
-- **Example**
 
 # Task
 
@@ -18,7 +11,4 @@
 
 - **Example**
 
-# Reference
-
-- **Summary**
 
