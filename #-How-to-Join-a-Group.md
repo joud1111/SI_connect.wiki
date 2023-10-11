@@ -1,5 +1,3 @@
-# How to Join a Group
-
 ##  **Summary**
 
 Joining a group is a straightforward process that allows you to become a member of a community or organization. In this example, we'll guide you through the steps to join a group.
