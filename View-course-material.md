@@ -24,11 +24,11 @@ You have logged into the course platform and have access to the course content.
 
 1. **Check Can Download:** Click the "Download" option to check if downloading is possible. Some files may not be downloadable.
 
-2. **Download Material:** If downloading is possible, click on the "Download" button. The course material will be saved to your device. If it is not possible, you will not be able to download, and the task ends.
+2. **Download file:** If downloading is possible, click on the "Download" button. The file will be saved to your device. If it is not possible, you will not be able to download, and the task ends.
 
 # **Result**
 
-Upon completing these steps, you will have successfully viewed the course material. If you followed the download steps and the material is downloadable, it will be saved to your device for offline access.
+Upon completing these steps, you will have successfully viewed the course material. If you followed the download steps and the file is downloadable, it will be saved to your device for offline access.
 
 # **Example**
 
