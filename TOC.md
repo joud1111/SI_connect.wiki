@@ -6,11 +6,11 @@
 >
 >>Log-in
 >
->> Communicate with instructor by live chat
+>> [Communicate with instructor by live chat](https://github.com/joud1111/SI_connect/wiki/cummunicate-with-instructor-by-live-chat/_edit)
 >
->> Join group
+>> [Join group](https://github.com/joud1111/SI_connect/wiki/How-to-Join-a-Group/_edit)
 >
->> Solve exercise
+>> [Solve exercise](https://github.com/joud1111/SI_connect/wiki/Solve-exercise/_edit)
 >
 >## Task for instructor and students
 >
@@ -24,7 +24,7 @@
 >
 >> Set absence information visible
 >
->> Create group
+>> [Create group]()
 >
 >> View group 
 >
@@ -32,7 +32,7 @@
 >
 >> Upload course material 
 >
->> Create list
+>> [Create list](https://github.com/joud1111/SI_connect/wiki/How-to-Create-a-List/_edit)
 >
 >> Activate live chat
 >
