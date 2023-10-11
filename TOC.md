@@ -1,8 +1,14 @@
 # Concept
 
+## Summary
+
+## Detailed overview
+
+## Example 
+
 # Task
 
->## Task for Student
+>## Task for student
 >
 >>Log-in
 >
@@ -11,7 +17,7 @@
 >> Join group
 >
 >> Solve exercise
-
+>
 >## Task for instructor and students
 >
 >> View course material
@@ -19,8 +25,8 @@
 >> View absence information 
 >
 >> View exercise 
-
->## Task for Instructor
+>
+>## Task for instructor
 >
 >> Set absence information visible
 >
