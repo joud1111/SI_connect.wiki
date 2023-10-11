@@ -1,5 +1,3 @@
-
-
 ## **Summary**
 
 Creating a list is a simple task that allows you to organize items or information. In this guide, we'll walk you through the steps to create a list.
