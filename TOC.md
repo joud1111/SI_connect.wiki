@@ -8,7 +8,7 @@
 >
 >> [Communicate with instructor by live chat](https://github.com/joud1111/SI_connect/wiki/cummunicate-with-instructor-by-live-chat/_edit)
 >
->> [Join group](https://github.com/joud1111/SI_connect/wiki/How-to-Join-a-Group/_edit)
+>> [Join group](https://github.com/joud1111/SI_connect/wiki/Join-a-group)
 >
 >> [Solve exercise](https://github.com/joud1111/SI_connect/wiki/Solve-exercise/_edit)
 >
@@ -34,9 +34,9 @@
 >
 >> [Create list](https://github.com/joud1111/SI_connect/wiki/Create-a-list/_edit)
 >
->> Activate live chat
+>> [Activate live chat](https://github.com/joud1111/SI_connect/wiki/Activate-live-chat)
 >
->> Disable live chat
+>> [Disable live chat](https://github.com/joud1111/SI_connect/wiki/Disable-live-chat)
 >
 >> Take attendance 
 
