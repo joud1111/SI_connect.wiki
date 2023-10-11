@@ -1,11 +1,5 @@
 # Concept
 
->>## Summary
->
->>## Detailed overview
->
->>## Example 
-
 # Task
 
 >## Task for student
