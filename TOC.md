@@ -14,7 +14,7 @@
 >
 >## Task for instructor and students
 >
->> View course material
+>> [View course material](https://github.com/joud1111/SI_connect/wiki/View-course-material)
 >
 >> View absence information 
 >
