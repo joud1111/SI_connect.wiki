@@ -1,4 +1,4 @@
-# [Concept](https://github.com/joud1111/SI_connect/wiki/Concept/_edit)
+# [Concept](https://github.com/joud1111/SI_connect/wiki/Concept)
 
 # Task
 
@@ -6,11 +6,11 @@
 >
 >>Log-in
 >
->> [Communicate with instructor by live chat](https://github.com/joud1111/SI_connect/wiki/cummunicate-with-instructor-by-live-chat/_edit)
+>> [Communicate with instructor by live chat](https://github.com/joud1111/SI_connect/wiki/cummunicate-with-instructor-by-live-chat)
 >
 >> [Join group](https://github.com/joud1111/SI_connect/wiki/Join-a-group)
 >
->> [Solve exercise](https://github.com/joud1111/SI_connect/wiki/Solve-exercise/_edit)
+>> [Solve exercise](https://github.com/joud1111/SI_connect/wiki/Solve-exercise)
 >
 >## Task for instructor and students
 >
@@ -32,7 +32,7 @@
 >
 >> Upload course material 
 >
->> [Create list](https://github.com/joud1111/SI_connect/wiki/Create-a-list/_edit)
+>> [Create list](https://github.com/joud1111/SI_connect/wiki/Create-a-list)
 >
 >> [Activate live chat](https://github.com/joud1111/SI_connect/wiki/Activate-live-chat)
 >
