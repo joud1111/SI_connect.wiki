@@ -40,4 +40,4 @@
 >
 >> Take attendance 
 
-# [Reference](https://github.com/joud1111/SI_connect/wiki/Reference/_edit)
+# [Reference](https://github.com/joud1111/SI_connect/wiki/Reference)
