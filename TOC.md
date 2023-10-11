@@ -1,4 +1,8 @@
-># Student
+# Concept
+
+# Task
+
+>## Task for Student
 >
 >>Log-in
 >
@@ -8,7 +12,7 @@
 >
 >> Solve exercise
 
-># instructor and students
+>## Task for instructor and students
 >
 >> View course material
 >
@@ -16,7 +20,7 @@
 >
 >> View exercise 
 
-># Instructor
+>## Task for Instructor
 >
 >> Set absence information visible
 >
@@ -35,3 +39,6 @@
 >> Disable live chat
 >
 >> Take attendance 
+
+# Reference
+>## Summary
