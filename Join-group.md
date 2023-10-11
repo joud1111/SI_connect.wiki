@@ -1,6 +1,4 @@
 # How to Join a Group
-***
-
 
 ##  **Summary**
 
