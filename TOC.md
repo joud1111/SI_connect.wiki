@@ -24,7 +24,7 @@
 >
 >> Set absence information visible
 >
->> [Create group]()
+>> Create group
 >
 >> View group 
 >
