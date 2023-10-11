@@ -40,5 +40,4 @@
 >
 >> Take attendance 
 
-# Reference
->## Summary
+# [Reference](https://github.com/joud1111/SI_connect/wiki/Reference/_edit)
