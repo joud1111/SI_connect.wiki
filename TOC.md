@@ -32,7 +32,7 @@
 >
 >> Upload course material 
 >
->> [Create list](https://github.com/joud1111/SI_connect/wiki/How-to-Create-a-List/_edit)
+>> [Create list](https://github.com/joud1111/SI_connect/wiki/Create-a-list/_edit)
 >
 >> Activate live chat
 >
