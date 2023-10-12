@@ -1,14 +1,13 @@
-# Task
 
-- **Summary**
+# **Summary**
 
 This task involves setting the absence information to be visible for a specific course and class. By completing this task, instructor will be able to view the absence information for the selected course and class.
 
-- **Prerequisites**
+# **Prerequisites**
 
  Access to the system where the absence information settings can be modified and choose specific course.
 
-- **Steps**
+# **Steps**
 
  1. Choose Course.
 
@@ -19,11 +18,11 @@ This task involves setting the absence information to be visible for a specific 
      - Enable the setting to make the absence information visible for the chosen class.
      - Save the changes.
 
-- **Result** 
+# **Result** 
 
  After completing these steps, the absence information will be set to visible for the selected course and class.
 
-- **Example**
+# **Example**
 
 1. Choose Course:
    - Choose the (Technical Writing) course.
