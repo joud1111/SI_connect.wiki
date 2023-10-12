@@ -10,9 +10,7 @@ This task involves setting the absence information to be visible for a specific 
 
 - **Steps**
 
- 1. Set Course:
-     - Identify the course.
-     - Find the option to manage absence information visibility for the course.
+ 1. Choose Course.
 
   2. Choose Class:
      - select a specific class.
@@ -27,15 +25,14 @@ This task involves setting the absence information to be visible for a specific 
 
 - **Example**
 
-1. Set Course:
-   - Identify the (Technical Writing) course.
-   - Find the option within the course settings to manage absence information visibility (set absence information visible).
+1. Choose Course:
+   - Choose the (Technical Writing) course.
 
 2. Choose Class:
    - Select the specific class from the (Technical Writing) course (class 4).
 
 3. Set Absence Information Visible:
-   - Enable the setting to make the absence information visible for the chosen class(enable visibility).
-   - Save the changes to update the settings(save).
+   - Enable the setting to make the absence information visible for the chosen class (enable visibility).
+   - Save the changes to update the settings (save).
 
 
