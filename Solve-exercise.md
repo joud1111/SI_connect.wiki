@@ -1,12 +1,11 @@
 
-# task
 
-- **Summary**
+# Summary
    
-    - it have Choose course,Choose exercise,Solved exercises,View exercise,And answer.
+    - Solving exercises is an applied process aimed at practicing and applying the concepts and knowledge learned in a specific field.
       
     
-- **Prerequisites**
+# Prerequisites
 
 
 - **Steps**
