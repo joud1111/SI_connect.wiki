@@ -12,6 +12,8 @@ in this section you will be able to view a specific group within a course and cl
 
 # Steps
 
+![more details ]("C:\Users\Joud2\Downloads\photo_5861722283150787213_y.jpg")
+
 1. Choose Course
 
 2. Choose Class
