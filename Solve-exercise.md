@@ -1,24 +1,3 @@
-# concept
-   
-- **Summary**
-
-     - Solving exercises or problems is the process of applying general knowledge and concepts to a specific problem with the aim of arriving at a 
-       correct answer or logical solution.
-
-- **Detailed overview**
-     
-     - Solving exercises or problems requires a systematic approach to finding the solution. Here is a detailed overview of the steps you can follow to 
-       solve the exercise effectively:
-
-      1. Choose course.
-      2. Choose exercise.
-      3. Solve exercise.
-      4. View exercise.
-      5. Send answer.
-
-- **Example**
-
-
 
 # task
 
@@ -65,7 +44,4 @@
        4. After solving the equation, review the solution to ensure its correctness.
        5. Send the answer on an online educational platform.
 
-# reference
-
-- **Summary**
 
