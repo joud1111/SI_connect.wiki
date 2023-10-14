@@ -12,7 +12,7 @@ in this section you will be able to view a specific group within a course and cl
 
 # Steps
 
-![more details ]("C:\Users\Joud2\Downloads\photo_5861722283150787213_y.jpg")
+![photo_5861722283150787213_y](https://github.com/joud1111/SI_connect/assets/147243966/761aea2c-2b87-4b0e-a9bf-008a50644529)
 
 1. Choose Course
 
