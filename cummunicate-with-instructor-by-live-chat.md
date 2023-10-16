@@ -12,14 +12,17 @@ You should enroll in the chosen course.Upon successful enrollment, students gain
 # **Steps**
 
 1. Select a course that matches your interests and goals.
+![photo_5866048582233211123_y](https://github.com/joud1111/SI_connect/assets/147243966/db37c0e1-5e13-490c-af15-82ba206d9b45)
 
 2. Enter live chat after enrolling in the chosen course.
 
+![photo_5866048582233211125_y](https://github.com/joud1111/SI_connect/assets/147243966/fcf38ad4-38ce-475d-945a-2351f79f8eb2)
 
 #  **Result** 
 
 The result is the ability to effectively communicate with an instructor through chat.
 
+![photo_5866048582233211126_y](https://github.com/joud1111/SI_connect/assets/147243966/9655625a-a12e-4e7e-a3b8-eb524f64c330)
 
 
 #  **Example**
