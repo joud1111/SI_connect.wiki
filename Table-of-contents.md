@@ -16,9 +16,9 @@
 >
 >> [View course material](https://github.com/joud1111/SI_connect/wiki/View-course-material)
 >
->> View absence information 
+>> [View absence information](https://github.com/joud1111/SI_connect/wiki/view-absence-information) 
 >
->> View exercise 
+>> [View exercise](https://github.com/joud1111/SI_connect/wiki/view-exercise)
 >
 >## Task for instructor
 >
@@ -38,6 +38,6 @@
 >
 >> [Disable live chat](https://github.com/joud1111/SI_connect/wiki/Disable-live-chat)
 >
->> Take attendance 
+>> [Take attendance](https://github.com/joud1111/SI_connect/wiki/Upload-course-material)
 
 # [Reference](https://github.com/joud1111/SI_connect/wiki/Reference)
