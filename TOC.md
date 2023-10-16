@@ -1,1 +1,44 @@
 Welcome to the SI_connect wiki!
+# [Concept](https://github.com/joud1111/SI_connect/wiki/Concept)
+
+# Task
+
+>## Task for student
+>
+>>Log-in
+>
+>> [Communicate with instructor by live chat](https://github.com/joud1111/SI_connect/wiki/cummunicate-with-instructor-by-live-chat)
+>
+>> [Join group](https://github.com/joud1111/SI_connect/wiki/Join-a-group)
+>
+>> [Solve exercise](https://github.com/joud1111/SI_connect/wiki/Solve-exercise)
+>
+>## Task for instructor and students
+>
+>> [View course material](https://github.com/joud1111/SI_connect/wiki/View-course-material)
+>
+>> View absence information 
+>
+>> View exercise 
+>
+>## Task for instructor
+>
+>> Set absence information visible
+>
+>> Create group
+>
+>> View group 
+>
+>> Create exercise 
+>
+>> Upload course material 
+>
+>> [Create list](https://github.com/joud1111/SI_connect/wiki/Create-a-list)
+>
+>> [Activate live chat](https://github.com/joud1111/SI_connect/wiki/Activate-live-chat)
+>
+>> [Disable live chat](https://github.com/joud1111/SI_connect/wiki/Disable-live-chat)
+>
+>> Take attendance 
+
+# [Reference](https://github.com/joud1111/SI_connect/wiki/Reference)
