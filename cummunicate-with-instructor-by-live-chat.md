@@ -1,15 +1,15 @@
 # Task
 
-#  **Summary**
+## **Summary**
 
 Communication with instructor involves two steps: choosing a course and entering a live chat for communication with the instructor. This allows individuals to select their desired course and engage in direct chat-based interaction with the instructor for guidance and support.
 
 
-#  **Prerequisites**
+## **Prerequisites**
 
 You should enroll in the chosen course.Upon successful enrollment, students gain access to communication channels, such as live chat to engage with instructors.
 
-# **Steps**
+## **Steps**
 
 ![photo_5866048582233211193_y (1)](https://github.com/joud1111/SI_connect/assets/147243966/a708a6c6-50c5-44aa-a143-69cef4c8b465)
 
@@ -19,14 +19,14 @@ You should enroll in the chosen course.Upon successful enrollment, students gain
 2. Enter live chat after enrolling in the chosen course.
 
 
-#  **Result** 
+##  **Result** 
 
 The result is the ability to effectively communicate with an instructor through chat.
 
 ![photo_5866048582233211126_y](https://github.com/joud1111/SI_connect/assets/147243966/9655625a-a12e-4e7e-a3b8-eb524f64c330)
 
 
-#  **Example**
+##  **Example**
 
 you want to communicate with your instructor in course (Intro to Web Development):
 1. Choose course (Select "Intro to Web Development" from available courses)
