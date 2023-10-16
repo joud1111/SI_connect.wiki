@@ -24,7 +24,7 @@
 >
 >> [Set absence information visible](https://github.com/joud1111/SI_connect/wiki/set-absence-information-visible)
 >
->> Create group
+>> [Create group](https://github.com/joud1111/SI_connect/wiki/Creat-group)
 >
 >> View group 
 >
