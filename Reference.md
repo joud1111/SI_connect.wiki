@@ -14,7 +14,8 @@
 | Activate Live Chat         | Live chat functionality is activated, allowing students and instructors to interact. |
 | Disable Live Chat          | Live chat functionality is disabled, restricting real-time communication. |
 | Take Attendance            | Attendance records are accurately documented for the chosen course and class. |
-| **For Student**        |                                                                                                                                                                                                        | Log-in                                    | Successful login grants access to the student's account, allowing them to view course materials, interact with instructors and peers.   |
+| **For Student**        | 
+|                                                                                                                                                                                                        Log-in                     | Successful login grants access to the student's account, allowing them to view course materials, interact with instructors and peers. |
 | Communicate with instructor by live chat  | By communicating with the instructor through live chat, students can ask questions, seek clarification, and engage in interactive discussions. |
 | Join group                                | By joining a group, students can actively participate in group discussions, collaborate on projects or assignments, and benefit from peer support. |
 | Solve exercise                            | By solving exercises, students reinforce their learning, apply concepts, develop problem-solving skills, and receive feedback from instructors. |
