@@ -28,7 +28,7 @@
 >
 >> [View group](https://github.com/joud1111/SI_connect/wiki/View-group) 
 >
->> Create exercise 
+>> [Create exercise](https://github.com/joud1111/SI_connect/wiki/Creat-exercise) 
 >
 >> Upload course material 
 >
