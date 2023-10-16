@@ -30,7 +30,7 @@
 >
 >> [Create exercise](https://github.com/joud1111/SI_connect/wiki/Creat-exercise) 
 >
->> Upload course material 
+>> [Upload course material](https://github.com/joud1111/SI_connect/wiki/Upload-course-material)
 >
 >> [Create list](https://github.com/joud1111/SI_connect/wiki/Create-a-list)
 >
@@ -38,6 +38,6 @@
 >
 >> [Disable live chat](https://github.com/joud1111/SI_connect/wiki/Disable-live-chat)
 >
->> [Take attendance](https://github.com/joud1111/SI_connect/wiki/Upload-course-material)
+>> Take attendance
 
 # [Reference](https://github.com/joud1111/SI_connect/wiki/Reference)
