@@ -29,9 +29,6 @@ You should have access to the online learning platform and be logged in as an in
 
 ![photo_5866048582233211161_y](https://github.com/joud1111/SI_connect/assets/147243966/b8d33056-91f4-402d-b3fe-4740e1324fdc)
 
-
-      - Save the changes.
-
 # Result 
 
 you will have successfully created a new group within the chosen course and class.
@@ -50,4 +47,3 @@ you will have successfully created a new group within the chosen course and clas
 3. Create Group:
      - locate the option to create a new group (creat group).
      - Provide a name and any additional details for the group (Technical Writing - class 4).
-     - Save the changes(save).
