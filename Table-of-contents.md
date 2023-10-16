@@ -4,7 +4,7 @@
 
 >## Task for student
 >
->>Log-in
+>>[Log-in](https://github.com/joud1111/SI_connect/wiki/Log%E2%80%90in)
 >
 >> [Communicate with instructor by live chat](https://github.com/joud1111/SI_connect/wiki/cummunicate-with-instructor-by-live-chat)
 >
