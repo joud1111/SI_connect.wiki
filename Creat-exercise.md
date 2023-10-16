@@ -8,6 +8,10 @@ The task is to create an exercise for a specific course and class. You have the 
 - You need to have identified the course and class for which you want to create the exercise.
 
 # Steps:
+
+![photo_5866048582233211175_y](https://github.com/joud1111/SI_connect/assets/147243966/f1843486-a943-44f5-8e88-f0b30ed50117)
+
+
 1. Choose Course.
 
 2. Choose Class:
