@@ -22,7 +22,7 @@
 >
 >## Task for instructor
 >
->> Set absence information visible
+>> [Set absence information visible](https://github.com/joud1111/SI_connect/wiki/set-absence-information-visible)
 >
 >> Create group
 >
