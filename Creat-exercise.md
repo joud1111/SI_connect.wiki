@@ -1,13 +1,13 @@
 # Task
 
-# Summary:
+## Summary:
 The task is to create an exercise for a specific course and class. You have the option to include an auto-correct feature for the exercise.
 
-# Prerequisites:
+## Prerequisites:
 - You should have access to the online learning platform and be logged in as an instructor. 
 - You need to have identified the course and class for which you want to create the exercise.
 
-# Steps:
+## Steps:
 
 ![photo_5866048582233211175_y](https://github.com/joud1111/SI_connect/assets/147243966/f1843486-a943-44f5-8e88-f0b30ed50117)
 
@@ -31,11 +31,11 @@ The task is to create an exercise for a specific course and class. You have the 
    - If auto-correct is not enabled:
      - Save the changes to create the exercise without auto-correction.
 
-# Result:
+## Result:
 After completing these steps, you will have successfully created an exercise for the chosen course and class.
 The exercise will either have an auto-correct feature enabled with a correct answer or will not have auto-correction.
 
-# Example:
+## Example:
 Let's say you are an instructor using an online learning platform to teach a (Technical Writing) course. 
 You want to create an exercise for the class "Technical Writing 101." Here's how you can complete the task:
 
