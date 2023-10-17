@@ -3,9 +3,8 @@
 # Task
 
 >## Task for student
-
-is the tasks that they can perform in student instructor connect.
-
+>
+>is the tasks that they can perform in student instructor connect.
 >
 >>[Log-in](https://github.com/joud1111/SI_connect/wiki/Log%E2%80%90in)
 >
@@ -15,11 +14,11 @@ is the tasks that they can perform in student instructor connect.
 >
 >> [Solve exercise](https://github.com/joud1111/SI_connect/wiki/Solve-exercise)
 >
->## Task for instructor and students
-    
-"Task for Instructor and Student” is an application that helps teachers create and assign tasks to students and enables students to carry out those 
- tasks and submit them to the teacher.
 
+>## Task for instructor and students
+>   
+> "Task for Instructor and Student” is an application that helps teachers create and assign tasks to students and enables students to carry out those 
+ tasks and submit them to the teacher.
 >
 >> [View course material](https://github.com/joud1111/SI_connect/wiki/View-course-material)
 >
@@ -27,7 +26,9 @@ is the tasks that they can perform in student instructor connect.
 >
 >> [View exercise](https://github.com/joud1111/SI_connect/wiki/view-exercise)
 >
+
 >## Task for instructor
+> Tasks that an instructor can do in Student Instructor Connect.
 >
 >> [Set absence information visible](https://github.com/joud1111/SI_connect/wiki/set-absence-information-visible)
 >
