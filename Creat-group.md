@@ -2,12 +2,12 @@
 
 ## Summary
 
-The task involves creating a new group within a specific course and class on an online learning platform.
+The task involves creating a new group within a specific course and class.
 
 
 ## Prerequisites
 
-You should have access to the online learning platform and be logged in as an instructor.
+You should have access to the software and be logged in as an instructor.
 
 ## Steps
 
@@ -25,11 +25,11 @@ You should have access to the online learning platform and be logged in as an in
 
 ![photo_5866048582233211162_y](https://github.com/joud1111/SI_connect/assets/147243966/3caf99e6-0054-40a9-b98f-e3c7534c844b)
 
-      - Provide a name and any additional details for the group.
+write the number of groups and any additional details.
 
 ![photo_5866048582233211161_y](https://github.com/joud1111/SI_connect/assets/147243966/b8d33056-91f4-402d-b3fe-4740e1324fdc)
 
-## Result 
+## Result
 
 you will have successfully created a new group within the chosen course and class.
 
@@ -46,4 +46,5 @@ you will have successfully created a new group within the chosen course and clas
 
 3. Create Group:
      - locate the option to create a new group (creat group).
-     - Provide a name and any additional details for the group (Technical Writing - class 4).
+     - write the number of groups (4 groups).
+.
