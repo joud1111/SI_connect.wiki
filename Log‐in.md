@@ -1,19 +1,18 @@
 
 # Summary
   
-Login is a process carried out by a user to access his personal account on a specific platform or system.
+Log-in is a process carried out by a student to access his personal account .
   
 # Prerequisites
 
-It requires entering valid credential information such as username and password.
+It requires entering valid  information such as username and password.
 
 # Steps
 
    Here are the steps to log in to your account:
 
 
-   1. enter email and password: Enter your username in the required user or email field. Some systems may require that you use your email address as your 
-      username.
+   1. enter email and password: Enter your email and password in the required  fi. 
 
 
    2. Check if the student at the system: Enter the student information you want to verify, such as user name or email. Click on the Search or Verify 
