@@ -4,7 +4,7 @@
 The task is to create an exercise for a specific course and class. You have the option to include an auto-correct feature for the exercise.
 
 ## Prerequisites:
-- You should have access to the online learning platform and be logged in as an instructor. 
+- You should have access to the software as an instructor.
 - You need to have identified the course and class for which you want to create the exercise.
 
 ## Steps:
@@ -26,10 +26,7 @@ The task is to create an exercise for a specific course and class. You have the 
    - If no, skip to step 5.
 
 5. Create Exercise:
-   - If auto-correct is enabled:
-     - Save the changes to create the exercise with auto-correction.
-   - If auto-correct is not enabled:
-     - Save the changes to create the exercise without auto-correction.
+   - The exercise will be created.
 
 ## Result:
 After completing these steps, you will have successfully created an exercise for the chosen course and class.
@@ -56,8 +53,6 @@ You want to create an exercise for the class "Technical Writing 101." Here's how
     - If no, skip to step 5.
 
 5. Create Exercise:
-   - If auto-correct is enabled:
-     - Save the changes to create the exercise with auto-correction(create exercise).
-   - If auto-correct is not enabled:
-     - Save the changes to create the exercise without auto-correction((create exercise).
+   - The exercise will be created (Technical writing exercise).
+
 
