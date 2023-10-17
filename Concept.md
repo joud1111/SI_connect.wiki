@@ -27,7 +27,7 @@ What Student Instructor Connect Is:
    * For Students:
 
      *  Log in to their accounts.
-     *  Communicate with teachers using live chat.
+     *  Communicate with instructors using live chat.
      *  Join groups for teamwork.
      *  Complete exercises.
 
