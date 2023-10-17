@@ -13,6 +13,10 @@
 >> [Solve exercise](https://github.com/joud1111/SI_connect/wiki/Solve-exercise)
 >
 >## Task for instructor and students
+    
+"Task for Instructor and Student” is an application that helps teachers create and assign tasks to students and enables students to carry out those 
+ tasks and submit them to the teacher.
+
 >
 >> [View course material](https://github.com/joud1111/SI_connect/wiki/View-course-material)
 >
