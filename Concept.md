@@ -44,7 +44,7 @@ What Student Instructor Connect Is:
      *   See and manage these groups.
      *   Create exercises for students.
      *   Upload course materials for the classes.
-     *   Generate lists or schedules.
+     *   Generate lists.
      *   Activate the live chat feature for communication.
      *   Deactivate the live chat feature.
      *   Keep a record of the attendance of students in class.
