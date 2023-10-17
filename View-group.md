@@ -18,15 +18,12 @@ in this section you will be able to view a specific group within a course and cl
 1. Choose Course
 
 2. Choose Class
-   - Select the specific class from the course.
 
 3. View Group
-   - Once the course and class are selected, locate the option to view groups.
-   - Find the specific group you wish to view and click on it.
 
 ## Result:
 
-you will be able to view the details and members of the selected group within the chosen course and class.
+you will be able to view group within the chosen course and class.
 
 
 ## Example:
@@ -38,5 +35,5 @@ you will be able to view the details and members of the selected group within th
    - Select the specific class from the (Technical Writing) course (class 4).
 
 3. View Group:
-   - Once the course and class are selected, locate the option to view groups (view group).
+   - Once the course and class are selected, choose (view group).
    - Find the specific group you wish to view and click on it (Technical Writing - class 4).
