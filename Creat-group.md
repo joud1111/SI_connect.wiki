@@ -7,7 +7,7 @@ The task involves creating a new group within a specific course and class.
 
 ## Prerequisites
 
-You should have access to the software and be logged in as an instructor.
+You should have access to the software as an instructor.
 
 ## Steps
 
