@@ -2,12 +2,12 @@
 
 ## Summary
 
-in this section you will be able to view a specific group within a course and class on an online learning platform.
+in this section you will be able to view a specific group within a course and class.
 
 
 ## Prerequisites
 
-- You should have access to the online learning platform and be logged in as an instructor or administrator. 
+- You should have access to the software as an instructor. 
 - there should be an existing group within the chosen course and class.
 
 
