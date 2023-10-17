@@ -21,9 +21,7 @@ It requires entering valid  information such as username and password.
    3. create barcode: You can create a barcode through an online site, then select the type of code you want, then write the text in the designated 
       space, then click on “create barcode ” to create the barcode that will appear on the right of the screen.
 
-   4. activate download: On the course page, check the settings of the file for which you want to activate the download feature. Verify that the “Enable 
-                         Download” or “Enable Download” option is selected or enabled, After specifying the file settings, save the changes or click the 
-                         “Activate Download” button to activate the download feature.
+   
    
 # Result
 
