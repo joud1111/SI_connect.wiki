@@ -10,6 +10,8 @@ You must be logged into your account and have access to the course materials.
 
 1. **Choose Course:** Begin by selecting the course you want to access.
 
+![image](https://github.com/joud1111/SI_connect/blob/main/B1A9D959-1AF7-4F40-9C19-2491A9A07340.jpeg)
+
 2. **Student or Instructor:** If you are an instructor, proceed to step 3. If you are a student, move directly to step 4.
 
 3. **Choose Class:** As an instructor, choose the specific class for which you want to view course material.
