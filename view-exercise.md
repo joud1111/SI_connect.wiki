@@ -28,7 +28,6 @@ This task involves the instructor and student viewing an exercise. The steps inc
    
 # Result
 
-Your greater understanding of the exercise and its details, such that you are able to read and understand the exercise instructions and the requirements necessary to complete this exercise.
 
 # Example
 
