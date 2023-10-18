@@ -14,6 +14,8 @@ You are currently using a platform or service with active live chat functionalit
 
 2. **Choose Class:** Within the selected course or area, navigate to the specific class or section where live chat is active. This is where you have been engaging in real-time conversations.
 
+![image](https://github.com/joud1111/SI_connect/blob/main/9C31548D-1F2D-4641-B8DA-7802E1CBB43A.jpeg)
+
 3. **Disable Live Chat:** Look for the "Disable Live Chat" or equivalent button or setting. Click on it to deactivate the live chat functionality.
 
 # **Result**
