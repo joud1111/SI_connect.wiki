@@ -36,6 +36,8 @@ You must be logged into your account and have access to the course materials.
 
 1. **Check Can Download:** Click the "Download" option to check if downloading is possible. Some files may not be downloadable.
 
+![image](https://github.com/joud1111/SI_connect/blob/main/DB0E5ED5-DA0D-4B1E-A297-ADFBE087A1E2.jpeg)
+
 2. **Download file:** If downloading is possible, The file will be saved to your device. If it is not possible, you will not be able to download, and a message will appear “Download not available”.
 
 # **Result**
