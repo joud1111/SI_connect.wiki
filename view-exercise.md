@@ -28,19 +28,11 @@ This task involves the instructor and student viewing an exercise. The steps inc
    
 # Result
 
+ The instructor and student were able to  view the exercise in the course and class.
 
 # Example
 
-When we practice yoga for 30 minutes a day we get:
-
-1- Increase your flexibility.
-
-2- Strengthening the muscles.
-
-3- Improve balance and coordination.
-
-4- Reducing stress and anxiety.
-
-5- Improving the health situation.
-
+1. choose the (Technical writing) course.
+2. Choose the(class 4). 
+3. view exercise:
 
