@@ -18,14 +18,19 @@ You must be logged into your account and have access to the course materials.
 
 ![image](https://github.com/joud1111/SI_connect/blob/main/9C31548D-1F2D-4641-B8DA-7802E1CBB43A.jpeg)
 
-3. **View course material:** After selecting the course or class, go to the “Course Material” section. Click on it to access the files.
 
+3. **Course material:** After selecting the course or class, click on the “Course Material” button.
 
 ![image](https://github.com/joud1111/SI_connect/blob/main/55E19CEA-4AA8-4090-94DE-45091C3418A4.jpeg)
 
-4. The files will appear, choose the file you want to view.
+**Note:** If you are an instructor, proceed to step 4. If you are a student, move directly to step 5.
 
-5. **Download option:** If you want to download the file, continue with the download steps. If not, you are done.
+4. **View course matiral:** As an instructor, click on the “ View course matiral” button.
+
+
+5. The files will appear, choose the file you want to view.
+
+6. **Download option:** If you want to download the file, continue with the download steps. If not, you are done.
 
 ###  Download Steps (if available)
 
