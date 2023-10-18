@@ -28,7 +28,7 @@ You must be logged into your account and have access to the course materials.
 
 # **Result**
 
-Upon completing these steps, you will have successfully viewed the course material. If you followed the download steps and the file is downloadable, it will be saved to your device.
+Upon completing these steps, you will have successfully viewed the course material. If you follow the download steps and the file is downloadable, it will be saved to your device.
 
 # **Example**
 
