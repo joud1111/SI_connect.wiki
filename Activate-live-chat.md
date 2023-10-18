@@ -22,6 +22,8 @@ You should have access to the software as an instructor.
 
 4. **Select the student:** Choose the student you want to write to.
 
+![image](https://github.com/joud1111/SI_connect/blob/main/9C120C72-F8ED-4B98-AEAE-0C43241F7665.jpeg)
+
 5. **write a message:** write the message to the student in the space designated for writing.
 
 ![image](https://github.com/joud1111/SI_connect/blob/main/420275AD-33D5-44C3-A7D4-E68EDCE6BABF.jpeg)
