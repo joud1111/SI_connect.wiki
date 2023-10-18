@@ -23,7 +23,7 @@ To view the exercises, you need a device like a computer, tablet, or smartphone 
    2. Choose class: Choosing a Class Based on your interests or needs, you determine which class you would like to take, There may be different classes 
       covering different topics or different levels of education.
 
-![صورة واتساب بتاريخ 1445-04-03 في 19 37 37_e62708f3](https://github.com/joud1111/SI_connect/assets/120459134/f6850d2b-439a-4468-906a-e9797cbb6aa6)
+![صورة واتساب بتاريخ 1445-04-03 في 19 42 03_f459f929](https://github.com/joud1111/SI_connect/assets/120459134/803cab3f-f5c1-4d83-8e49-fbea663d039b)
 
    3. view exercise: After choosing the exercise, we display its details on a separate page, which includes a description of the exercise, goals, 
       requirements, and instructions necessary to complete the exercise.
