@@ -43,6 +43,8 @@ You must be logged into your account and have access to the course materials.
 
 2. **Download file:** If downloading is possible, The file will be saved to your device. If it is not possible, you will not be able to download, and a message will appear “Download not available”.
 
+![image](https://github.com/joud1111/SI_connect/blob/main/8A13CAA2-D5E3-41E0-882F-A5BD65828064.jpeg)
+
 # **Result**
 
 Upon completing these steps, you will have successfully viewed the course material. If you follow the download steps and the file is downloadable, it will be saved to your device.
