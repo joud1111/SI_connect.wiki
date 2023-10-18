@@ -18,6 +18,8 @@ You should have access to the software as an instructor.
 
 3. **Create List:** In the chosen class, Click on the "Create List" button to initiate the list creation process.
 
+![image](https://github.com/joud1111/SI_connect/blob/main/80BFE015-49CC-4F7F-8D1E-02057075C4E3.jpeg)
+
 ## **Result**
 
 After completing these steps, you will have successfully created a list to help you stay organized and focused on your tasks.
