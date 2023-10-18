@@ -27,16 +27,14 @@ You must be logged into your account and have access to the course where the gro
 
 ##  **Result**
 
-Upon successfully completing these steps, you will become a member of the chosen group, gaining access to its content, discussions, and community.
+Upon successfully completing these steps, you will become a member of the chosen group.
 
 ##  **Example**
 
-Let's say you want to join a photography club in your community. Here's how you can do it:
-
-1. **Choose Course:** Start by selecting the course where the group you want to join.
+1. **Choose Course:** Start by selecting the course where the group you want to join(Technical Writing).
 
 
-2. **Open Group:** After selecting the course, go to the “group” section, where you can find a list of available groups.
+2. **Open Group:** After selecting the course, go to the “group” section, where you can find a list of available groups(group 19).
 
 3. **Join Group:** Locate the specific group you wish to join and click on the "Join" button.
 
