@@ -2,11 +2,13 @@
 
 # Summary
    
-Exercise display refers to the process of displaying the content of exercises and exercises. 
+Exercise display refers to the process of displaying the content of exercises. 
+
+Browse and review mathematical or mental exercise content.
   
 # Prerequisites
 
-To view the exercises, you will need a device such as a computer, tablet, or smartphone with an Internet connection to access the exercises.
+To view the exercises, you need a device like a computer, tablet, or smartphone with an Internet connection to access the exercises.
 
 # Steps
 
