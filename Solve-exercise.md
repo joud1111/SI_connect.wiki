@@ -10,7 +10,6 @@
 Before trying to solve the exercise, make sure you have the following:
 
   * Register for the course that contains the exercise.
-  * Basic understanding of the topic covered in the exercise.
 
 # Steps
 
@@ -25,8 +24,7 @@ Before trying to solve the exercise, make sure you have the following:
 
 ![صورة واتساب بتاريخ 1445-04-03 في 19 20 02_4b62961c](https://github.com/joud1111/SI_connect/assets/120459134/b30511c3-8ee2-47a1-880c-091e89babef2)
 
-   3. Solve the exercise: Read the exercise instructions carefully and understand the requirements. Take your time to think and come up with a solution. 
-      Use reference materials.
+   3. Solve the exercise: Read the exercise instructions carefully and understand the requirements.
 
 ![صورة واتساب بتاريخ 1445-04-03 في 19 20 03_2e75eddf](https://github.com/joud1111/SI_connect/assets/120459134/bc43b548-b663-42ed-ab5b-d14ebf97ef77)
 
@@ -34,7 +32,8 @@ Before trying to solve the exercise, make sure you have the following:
    4. View the exercise: Check your solution for accuracy and completeness.
 
 
-   5. Submit the answer: Submit your answer through an online form, or upload a file.
+   5. Submit the answer: Submit your answer by clicking on the “Submit” button.
+
 
 
 # Result
@@ -45,10 +44,8 @@ Before trying to solve the exercise, make sure you have the following:
 
 Let's go through an example to illustrate the steps:
 
-  1. Suppose you have chosen a course in mathematics.
-  2. I decided to work on an exercise related to solving equations.
-  3. We assume that the example asks you to solve a linear equation.
-  4. After solving the equation, review the solution to ensure its correctness.
-  5. Send the answer on an online educational platform.
-
+1. Choose the (Technical Writing) course.
+2. Choose the (exercise) section of the course and select the exercise.
+3. View the (exercise) Review your solution to ensure it meets your exercise requirements.
+4. Submit the (answer) via the course platform, either by copying and pasting it into a text box or uploading a file.
 
