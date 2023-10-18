@@ -16,7 +16,11 @@ You should have access to the software as an instructor.
 
 ![image](https://github.com/joud1111/SI_connect/blob/main/9C31548D-1F2D-4641-B8DA-7802E1CBB43A.jpeg)
 
-3. **Disable Live Chat:** Look for the "Disable Live Chat" or equivalent button or setting. Click on it to deactivate the live chat functionality.
+3. **Live Chat:** Look for the "Live chat" button. Click on it to display the students' names.
+
+![image](https://github.com/joud1111/SI_connect/blob/main/39E19BF1-F038-49B0-B2A3-9D2043A21F6B.jpeg)
+
+4. **Disable Live Chat:** Look for the "Disable Live Chat" or equivalent button or setting. Click on it to deactivate the live chat functionality.
 
 # **Result**
 
@@ -30,4 +34,6 @@ Suppose you've been using a social media platform, and you want to disable live 
 
 2. **Choose Class:** Within the selected course, go to the specific class where live chat is active(class 3).
 
-3. **Disable Live Chat:** Look for the "Disable Live Chat" or "Turn Off Chat" setting. Click on it to deactivate live chat. You may also have options to set your status to "Invisible" or "Offline."
+3. **Live Chat:** Look for the "Live chat" button. Click on it to display the students' names.
+
+4. **Disable Live Chat:** Look for the "Disable Live Chat" or "Turn Off Chat" setting. Click on it to deactivate live chat. You may also have options to set your status to "Invisible" or "Offline."
