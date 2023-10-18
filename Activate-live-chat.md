@@ -30,6 +30,8 @@ You should have access to the software as an instructor.
 
 6. **Send message:** Press the “send” button to send the message.
 
+![image](https://github.com/joud1111/SI_connect/blob/main/A702AC55-E92A-4D8B-BF44-CF0D65DCE93C.jpeg)
+
 # **Result**
 
 Upon completing these steps, live chat will be enabled, and you can start live chat with students.
