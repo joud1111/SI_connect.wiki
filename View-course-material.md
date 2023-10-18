@@ -27,6 +27,7 @@ You must be logged into your account and have access to the course materials.
 
 4. **View course matiral:** As an instructor, click on the “ View course matiral” button.
 
+![image](https://github.com/joud1111/SI_connect/blob/main/E99280CC-A483-467E-9D62-467EDA882530.jpeg)
 
 5. The files will appear, choose the file you want to view.
 
