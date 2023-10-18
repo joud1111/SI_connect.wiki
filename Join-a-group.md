@@ -27,7 +27,7 @@ You must be logged into your account and have access to the course where the gro
 
 ##  **Result**
 
-Upon successfully completing these steps, you will become a member of the chosen group.
+Upon completing these steps, you will become a member of the chosen group.
 
 ##  **Example**
 
