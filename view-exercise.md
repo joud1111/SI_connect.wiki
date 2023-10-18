@@ -2,31 +2,29 @@
 
 # Summary
    
-Exercise display refers to the process of displaying the content of exercises. 
-
-Browse and review mathematical or mental exercise content.
+This task involves the instructor and student viewing an exercise. The steps include choosing the course, selecting the class, and then viewing the exercise.
   
 # Prerequisites
 
-To view the exercises, you need a device like a computer, tablet, or smartphone with an Internet connection to access the exercises.
+* Register for the chosen course
+
+* Allow watching exercises 
 
 # Steps
 
    Here are the general steps to view exercises:
 
 
-   1. choose a course: Select the course for which you would like to view exercises and you can choose based on your educational level.
+   1. choose course: Choose the desired course from the available options. 
 
 ![صورة واتساب بتاريخ 1445-04-03 في 19 21 52_6e072195](https://github.com/joud1111/SI_connect/assets/120459134/13932f50-5421-4e5d-b78d-b719e8e83b59)
 
 
-   2. Choose class: Choosing a Class Based on your interests or needs, you determine which class you would like to take, There may be different classes 
-      covering different topics or different levels of education.
+   2. Choose class: choose the appropriate class related to the chosen course.
 
 ![صورة واتساب بتاريخ 1445-04-03 في 19 42 03_f459f929](https://github.com/joud1111/SI_connect/assets/120459134/803cab3f-f5c1-4d83-8e49-fbea663d039b)
 
-   3. view exercise: After choosing the exercise, we display its details on a separate page, which includes a description of the exercise, goals, 
-      requirements, and instructions necessary to complete the exercise.
+   3. view exercise: Click on the exercise you want to watch. 
    
 # Result
 
