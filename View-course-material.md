@@ -10,6 +10,8 @@ You must be logged into your account and have access to the course materials.
 
 1. **Choose Course:** Begin by selecting the course you want to access.
 
+![image](https://github.com/amal-f-alsharif/Documentation/blob/main/84015999-4CF8-4B7C-99E5-240A418D9F73.jpeg)
+
 2. **Student or Instructor:** If you are an instructor, proceed to step 3. If you are a student, move directly to step 4.
 
 3. **Choose Class:** As an instructor, choose the specific class for which you want to view course material.
