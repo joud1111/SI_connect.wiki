@@ -24,6 +24,8 @@ You should have access to the software as an instructor.
 
 5. **write a message:** write the message to the student in the space designated for writing.
 
+![image](https://github.com/joud1111/SI_connect/blob/main/420275AD-33D5-44C3-A7D4-E68EDCE6BABF.jpeg)
+
 6. **Send message:** Press the “send” button to send the message.
 
 # **Result**
