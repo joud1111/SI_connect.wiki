@@ -38,8 +38,6 @@ Upon completing these steps, live chat will be enabled, and you can start live c
 
 # **Example**
 
-Suppose you're using a professional networking platform, and you want to activate live chat to connect with potential colleagues. Here's how to do it:
-
 1. **Choose Course:** Begin by selecting the course where you want to activate live chat (Technical Writing).
 
 2. **Choose Class:** Within the selected course, go to the specific class where you wish to initiate live chat (class 4).
