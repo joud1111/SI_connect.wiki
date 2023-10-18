@@ -10,6 +10,8 @@ You should have access to the software as an instructor.
 
 1. **Choose Course:** Start by selecting the course where you want to create a list.
 
+![image](https://github.com/joud1111/SI_connect/blob/main/B9A7633E-AF70-40FB-9FC9-924A05B17E35.jpeg)
+
 2. **Choose Class:** Within the selected course, Go to the specific class where you want to create the list.
 
 3. **Create List:** In the chosen class, Click on the "Create List" button to initiate the list creation process.
