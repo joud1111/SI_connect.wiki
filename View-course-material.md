@@ -31,6 +31,8 @@ You must be logged into your account and have access to the course materials.
 
 5. The files will appear, choose the file you want to view.
 
+![image](https://github.com/joud1111/SI_connect/blob/main/5334B9EE-87FD-4065-BC90-AF28CAFB475E.jpeg)
+
 6. **Download option:** If you want to download the file, continue with the download steps. If not, you are done.
 
 ###  Download Steps (if available)
