@@ -45,11 +45,11 @@ When you log in to a social networking site, you enter your username and passwor
 
 1. enter email and password: Enter your username and password in the required field.
 
-2. check if is student at the system: 
+2. check if is student at the system: If you have a social media account, you exist.
 
 3. check if is the first time: 
 
-4. display error message:
+4. display error message: 
 
 5. create barcode:
 
