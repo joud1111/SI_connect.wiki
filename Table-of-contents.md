@@ -22,7 +22,7 @@
 >
 >> [Disable live chat](https://github.com/joud1111/SI_connect/wiki/Disable-live-chat)
 >
->> Take attendance
+>> [Take attendance](https://github.com/joud1111/SI_connect/wiki/Take-attendance)
 
 >### Task for student
 >
