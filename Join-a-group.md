@@ -20,6 +20,8 @@ You must be logged into your account and have access to the course where the gro
 
 4. A check mark (✓) will appear to the right of the button to ensure joining.
 
+![image](https://github.com/joud1111/SI_connect/blob/main/6F492840-C0EA-464F-8977-05FF58750CFD.jpeg)
+
 ##  **Result**
 
 Upon successfully completing these steps, you will become a member of the chosen group, gaining access to its content, discussions, and community.
