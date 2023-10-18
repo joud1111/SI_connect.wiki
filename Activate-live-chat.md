@@ -16,7 +16,7 @@ You should have access to the software as an instructor.
 
 ![image](https://github.com/joud1111/SI_connect/blob/main/9C31548D-1F2D-4641-B8DA-7802E1CBB43A.jpeg)
 
-3. **Enable Live Chat:** Look for the "Live chat" button. Click on it to display the students' names.
+3. **Live Chat:** Look for the "Live chat" button. Click on it to display the students' names.
 
 ![image](https://github.com/joud1111/SI_connect/blob/main/39E19BF1-F038-49B0-B2A3-9D2043A21F6B.jpeg)
 
