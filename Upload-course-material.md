@@ -1,44 +1,44 @@
+# Task
 
-
-# Summary
+## Summary
    
-Uploading course materials is the process of uploading and publishing educational materials and reference resources related to a specific educational course on an e-learning platform or educational portal. This process is carried out to provide the necessary content for students to access and use in the context of distance learning
+The task of involves selecting a course and class, choosing a file, activating download (if allowed), and finally uploading the course material.
+By completing this task, the instructor successfully uploads the course material for the chosen course and class.
   
-# Prerequisites
+## Prerequisites
 
-They must be uploaded carefully and organized to ensure the availability of quality educational content, accessibility and ease of use for students
+To complete this task, the instructor must have access to the course management system. Additionally, they should have the required permissions to upload and manage course materials.
 
-# Steps
+## Steps
 
-   Here are the general steps to view exercises:
+1. Choose Course:
+
+2. Choose Class:
+   - Select the specific class from the course.
+
+3. Choose File: The instructor selects the file that they want to upload as the course material. If the system allows for file downloads, the process moves to step 4. If file downloads are not allowed, the process moves to step 5.
+
+4. Activate Download: If file downloads are allowed, the instructor activates the download option for the uploaded file, enabling students to access and download the material.
 
 
-   1. choose a course: Select the course for which you would like to download materials.
+5. Upload Course Material: In this step, the instructor uploads the chosen file as the course material, making it available for students to access within the selected course and class.
+
+## Result
+
+By completing this task, the instructor successfully uploads the course material for the chosen course and class. Students can then access and download the material if the download option is activated.
+
+## Example
+
+1. Choose Course:
+   - Choose the (Technical Writing) course.
+
+2. Choose Class:
+   - Select the specific class from the (Technical Writing) course (class 4).
 
 
-   2. Choose class: Select the class for which you would like to download course materials. You may be able to find a list of classes available to you, 
-      or there may be an option to search for the class name in the search field on the platform.
+3. Choose File: The instructor selects the file that they want to upload as the course material (Chapter1 - Technical Writing).
 
+4. Activate Download: If file downloads are allowed, the instructor activates the download option for the uploaded file (Download avaliable).
 
-   3. choose file: Browse your computer, select the file you want to download, and click the Download or Upload button to start the downloading process.
-
-   4. activate download: On the course page, check the settings of the file for which you want to activate the download feature. Verify that the “Enable 
-                         Download” or “Enable Download” option is selected or enabled, After specifying the file settings, save the changes or click the 
-                         “Activate Download” button to activate the download feature.
-   
-# Result
-
-It contributes to facilitating students’ access to educational content, saving teachers time and effort, organizing content in an organized manner, enhancing interaction and communication, making it easy to update content, and tracking students’ progress and evaluation.
-
-# Example
-
- Here is an example of how to upload course materials using the eLearning platform:
-
-1. Log in to your account as a teacher or supervisor on the e-learning platform.
-
-2. Go to the page of the course whose materials you wish to download.
-
-3. Look for a button or link that says “Upload materials,” “Add new materials,” or something similar.
-
-4. Click the “Upload File” or “Browse” button to select the file
+5. Upload Course Material: In this step, the instructor successfully uploads the chosen file(Chapter1 - Technical Writing), making it available for students to access within the selected course and class (Technical Writing) course (class 4). 
 
