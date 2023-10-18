@@ -8,11 +8,9 @@ The task is to view absence information for an instructor and a student. It invo
    
 # Prerequisites
 
-Both instructor and student must have the necessary permissions and access to attendance records.
+The instructor and student have the necessary permissions to access absence information.
 
 # Steps
-
-   To solve the exercise, you can follow these steps:
 
 
    1. choose course: Go to the Course Management section and choose the desired course.
@@ -24,26 +22,15 @@ Both instructor and student must have the necessary permissions and access to at
    3. view absence information: The absence records include dates and reasons.
 
 
-   4. check visibility: The absence is visible to both the student and the teacher.
+   4. check visibility: The absence is visible to both the student and the instructor.
 
 
   
 # Result
 
-We can draw conclusions by displaying information about absences related to the specific classes or vision.
+ the student and the instructor can see the absence information.
 
 # Example
 
- This is an example of how absence information is displayed in the absence management system:
-
-1. After logging in to your account in the absence management system, the main control panel will appear.
-
-2. Select the class or group whose absence information you want to view.
-
-3. You will see a list of students who belong to the selected class or group.
-
-4. Choose the name of a specific student to view his absence information.
-
-5. You will see a detailed page containing information about absences related to this student.
-
+ Let's consider an example scenario where both an instructor and a student want to view absence information for the course "Technical Writing 101":
 
