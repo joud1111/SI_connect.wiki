@@ -21,7 +21,7 @@ You should have access to the software as an instructor.
 
 
 3. Create Group:
-     - locate the option to create group.
+     - locate the option to create a group.
 
 ![photo_5866048582233211162_y](https://github.com/joud1111/SI_connect/assets/147243966/3caf99e6-0054-40a9-b98f-e3c7534c844b)
 
