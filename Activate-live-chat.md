@@ -44,7 +44,7 @@ Suppose you're using a professional networking platform, and you want to activat
 
 2. **Choose Class:** Within the selected course, go to the specific class where you wish to initiate live chat (class 4).
     
-3. **Enable Live Chat:** Look for the "Live chat" button.
+3. **Live Chat:** Look for the "Live chat" button.
 
 4. **Select the student:** Choose the student you want to write to (Amal Fahad AL-sharif).
 
