@@ -45,6 +45,6 @@ you will have successfully created a new group within the chosen course and clas
    - Select the specific class from the (Technical Writing) course (class 4).
 
 3. Create Group:
-     - locate the option to create a new group (creat group).
+     - locate the option to create a new group (create group).
      - write the number of groups you want to create (4 groups).
 .
