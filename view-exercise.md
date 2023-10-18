@@ -34,5 +34,4 @@ This task involves the instructor and student viewing an exercise. The steps inc
 
 1. choose the (Technical writing) course.
 2. Choose the(class 4). 
-3. view exercise:
-
+3. view  the  (Exercise 1 exercise to Technical Writing).
