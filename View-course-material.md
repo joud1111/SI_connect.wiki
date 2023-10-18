@@ -20,13 +20,13 @@ You must be logged into your account and have access to the course materials.
 
 3. The files will appear, choose the file you want to view.
 
-5. **Download option:** If you want to download the file, check if there is a “Download” option. If available, continue with the download steps. If not, you are done.
+5. **Download option:** If you want to download the file, continue with the download steps. If not, you are done.
 
 ###  Download Steps (if available)
 
 1. **Check Can Download:** Click the "Download" option to check if downloading is possible. Some files may not be downloadable.
 
-2. **Download file:** If downloading is possible, The file will be saved to your device. If it is not possible, you will not be able to download, and the task ends.
+2. **Download file:** If downloading is possible, The file will be saved to your device. If it is not possible, you will not be able to download, and a message will appear “Download not available”.
 
 # **Result**
 
@@ -34,9 +34,7 @@ Upon completing these steps, you will have successfully viewed the course materi
 
 # **Example**
 
-Let's say you are a student taking an online course on a learning platform, and you want to access the course materials, which includes lecture notes and presentations:
-
-1. **Choose Course:** Log in to the learning platform and select the course you are enrolled in.
+1. **Choose Course:** Log in to your account and choose the course ().
 
 4. **View Course Material:** In the course menu, click on the "Course Material" section. Here, you can access the lecture notes and presentations.
 
