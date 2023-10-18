@@ -1,6 +1,7 @@
 
 # Task
 
+
 # Summary
    
   This task provides instructions for students on how to solve an exercise. The steps include selecting a course, choosing an exercise, solving the 
