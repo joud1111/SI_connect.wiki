@@ -16,7 +16,7 @@ You must be logged into your account and have access to the course materials.
 
 3. **Choose Class:** As an instructor, choose the specific class for which you want to view course material.
 
-![image](https://github.com/joud1111/SI_connect/blob/main/8B8E6484-8C9B-4B3B-89D0-D97870E95F9D.jpeg)
+![image](https://github.com/joud1111/SI_connect/blob/main/9C31548D-1F2D-4641-B8DA-7802E1CBB43A.jpeg)
 
 4. **View course material:** After selecting the course or class, go to the “Course Material” section. Click on it to access the files.
 
