@@ -42,3 +42,15 @@ When you log in correctly, you can successfully access your account.
 # Example
 
 When you log in to a social networking site, you enter your username and password, then click on the “Register” button. If the registration data is correct, you will be directed to your personal page on the social site. If it is incorrect, an error message will appear and you will be asked to try again.
+
+1. enter email and password: Enter your username and password in the required field.
+
+2. check if is student at the system: 
+
+3. check if is the first time: 
+
+4. display error message:
+
+5. create barcode:
+
+6. display home page:
