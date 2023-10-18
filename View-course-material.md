@@ -10,6 +10,7 @@ You must be logged into your account and have access to the course materials.
 
 1. **Choose Course:** Begin by selecting the course you want to access.
 
+![image]()
 
 2. **Student or Instructor:** If you are an instructor, proceed to step 3. If you are a student, move directly to step 4.
 
