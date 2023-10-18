@@ -32,7 +32,7 @@
    4. View the exercise: Once you have solved the exercise, you may need to view it to validate the answer or share it with your teacher or 
        supervisor. This may include showing the written answer or oral presentation of the solution.
 
-![صورة واتساب بتاريخ 1445-04-03 في 19 20 03_364d4f92](https://github.com/joud1111/SI_connect/assets/120459134/576439cc-ca31-4bfd-8614-791b5413b6cb)
+
 
    5. Submit the answer: If you need to submit the answer for evaluation or correction, follow the specified submission procedures. This may include 
       submitting the answer via email or through an online learning platform.
