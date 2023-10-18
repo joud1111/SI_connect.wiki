@@ -14,9 +14,11 @@ You must be logged into your account and have access to the course materials.
 
 2. **Student or Instructor:** If you are an instructor, proceed to step 3. If you are a student, move directly to step 4.
 
-3. **Choose Class:** As an instructor, you will be asked to choose the specific class or section for which you want to view course material.
+3. **Choose Class:** As an instructor, choose the specific class for which you want to view course material.
 
 4. **View course material:** After selecting the course or class, go to the “Course Material” section. Click on it to access the files.
+
+3. The files will appear, choose the file you want to view.
 
 5. **Download option:** If you want to download the file, check if there is a “Download” option. If available, continue with the download steps. If not, you are done.
 
@@ -24,11 +26,11 @@ You must be logged into your account and have access to the course materials.
 
 1. **Check Can Download:** Click the "Download" option to check if downloading is possible. Some files may not be downloadable.
 
-2. **Download file:** If downloading is possible, click on the "Download" button. The file will be saved to your device. If it is not possible, you will not be able to download, and the task ends.
+2. **Download file:** If downloading is possible, The file will be saved to your device. If it is not possible, you will not be able to download, and the task ends.
 
 # **Result**
 
-Upon completing these steps, you will have successfully viewed the course material. If you followed the download steps and the file is downloadable, it will be saved to your device for offline access.
+Upon completing these steps, you will have successfully viewed the course material. If you followed the download steps and the file is downloadable, it will be saved to your device.
 
 # **Example**
 
