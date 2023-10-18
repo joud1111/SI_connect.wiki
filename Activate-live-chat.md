@@ -18,6 +18,8 @@ You should have access to the software as an instructor.
 
 3. **Enable Live Chat:** Look for the "Live chat" button. Click on it to display the students' names.
 
+![image](https://github.com/joud1111/SI_connect/blob/main/39E19BF1-F038-49B0-B2A3-9D2043A21F6B.jpeg)
+
 4. **Select the student:** Choose the student you want to write to.
 
 5. **write a message:** write the message to the student in the space designated for writing.
