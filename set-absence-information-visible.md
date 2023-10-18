@@ -10,18 +10,18 @@ This task involves setting the absence information to be visible for a specific 
 
 ## **Steps**
 
- 1. Choose Course.
+ 1. **Choose Course**.
 
 ![photo_5866048582233211123_y](https://github.com/joud1111/SI_connect/assets/147243966/7a0d55d5-a35d-4797-aaed-ee8297d48dae)
 
-  2. Choose Class:
+  2. **Choose Class**:
 
      - select a specific class.
 
 ![photo_5866048582233211130_y](https://github.com/joud1111/SI_connect/assets/147243966/cb47ae21-4730-4a31-b4e1-9a8c795515dc)
 
 
-  3. Set Absence Information Visible:
+  3. **Set Absence Information Visible**:
      - Enable the setting to make the absence information visible for the chosen class.
 
 
@@ -34,13 +34,13 @@ This task involves setting the absence information to be visible for a specific 
 
 ## **Example**
 
-1. Choose Course:
+1. **Choose Course**:
    - Choose the (Technical Writing) course.
 
-2. Choose Class:
+2. **Choose Class**:
    - Select the specific class from the (Technical Writing) course (class 4).
 
-3. Set Absence Information Visible:
+3. **Set Absence Information Visible**:
    - Enable the setting to make the absence information visible for the chosen class (set visible).
 
 
