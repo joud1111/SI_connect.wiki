@@ -1,16 +1,16 @@
-**How to View Course Material and Download (if available)**
-
 # **Summary**
 
-Accessing course material is an essential part of your learning experience. In this guide, we will show you how to view course material, and if necessary, how to download it.
+The task involves displaying course material for students and instructors and downloading them if possible
 
 # **Prerequisites**
 
-You have logged into the course platform and have access to the course content.
+You must be logged into your account and have access to the course materials.
 
 # **Steps**
 
-1. **Choose Course:** Begin by selecting the course you are enrolled in and want to access the course materials.
+1. **Choose Course:** Begin by selecting the course you want to access.
+
+
 
 2. **Student or Instructor:** If you are an instructor, proceed to step 3. If you are a student, move directly to step 4.
 
