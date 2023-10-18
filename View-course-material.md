@@ -10,8 +10,6 @@ You must be logged into your account and have access to the course materials.
 
 1. **Choose Course:** Begin by selecting the course you want to access.
 
-
-
 2. **Student or Instructor:** If you are an instructor, proceed to step 3. If you are a student, move directly to step 4.
 
 3. **Choose Class:** As an instructor, choose the specific class for which you want to view course material.
@@ -34,8 +32,8 @@ Upon completing these steps, you will have successfully viewed the course materi
 
 # **Example**
 
-1. **Choose Course:** Log in to your account and choose the course ().
+1. **Choose Course:** Log in to your account and choose the course (Technical Writing).
 
-4. **View Course Material:** In the course menu, click on the "Course Material" section. Here, you can access the lecture notes and presentations.
+4. **View Course Material:** In the course menu, click on the "Course Material" section. Here, you can access the file (Introduction to software documentation).
 
-5. **Download Option:** You notice a "Download" button. Click on it to save the lecture notes to your device for offline access.
+5. **Download Option:** You notice a "Download" button. Click on it to save the file notes to your device for offline access.
