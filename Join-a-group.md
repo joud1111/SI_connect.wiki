@@ -16,6 +16,7 @@ You must be logged into your account and have access to the course where the gro
 
 3. **Join Group:** Locate the specific group you wish to join and click on the "Join" button.
 
+4. A check mark (✓) will appear to the right of the button to ensure joining.
 
 ##  **Result**
 
@@ -32,4 +33,4 @@ Let's say you want to join a photography club in your community. Here's how you 
 
 3. **Join Group:** Locate the specific group you wish to join and click on the "Join" button.
 
-
+4. A check mark (✓) will appear to the right of the button to ensure joining(join ✓).
