@@ -18,36 +18,36 @@ Before trying to solve the exercise, make sure you have the following:
    Follow these steps to solve an exercise:
 
 
-   1. Select a course: Choose the course that contains the exercise you want to solve.
+   1. Choose course: Choose the course that contains the exercise you want to solve.
 
 ![صورة واتساب بتاريخ 1445-04-03 في 19 21 52_6e072195](https://github.com/joud1111/SI_connect/assets/120459134/3346329b-9bf7-4f48-9380-69033b204d9c)
 
-   2. Choose an exercise: Go to the exercise section and choose the exercise you want to solve.
+   2. Choose exercise: Go to the exercise section and choose the exercise you want to solve.
 
 ![صورة واتساب بتاريخ 1445-04-03 في 19 20 02_4b62961c](https://github.com/joud1111/SI_connect/assets/120459134/b30511c3-8ee2-47a1-880c-091e89babef2)
 
-   3. Solve the exercise: Read the exercise instructions carefully and understand the requirements.
+  4. View the exercise: Check your solution for accuracy and completeness.
 
 ![صورة واتساب بتاريخ 1445-04-03 في 19 20 03_2e75eddf](https://github.com/joud1111/SI_connect/assets/120459134/bc43b548-b663-42ed-ab5b-d14ebf97ef77)
 
 
-   4. View the exercise: Check your solution for accuracy and completeness.
+  3. Solve exercise: Read the exercise instructions carefully and understand the requirements.
 
 
-   5. Submit the answer: Submit your answer by clicking on the “Submit” button.
+   5. Send answer: Submit your answer by clicking on the “Submit” button.
 
 
 
 # Result
 
-  By following these steps, you will succeed in solving the exercise and this helps enhance your knowledge and improve your problem-solving abilities.
+  It depends on your efforts and personal skills to solve the exercise.
 
 # Example
 
 Let's go through an example to illustrate the steps:
 
 1. Choose the (Technical Writing) course.
-2. Choose the (exercise) section of the course and select the exercise.
-3. View the (exercise) Review your solution to ensure it meets your exercise requirements.
-4. Submit the (answer) via the course platform, either by copying and pasting it into a text box or uploading a file.
+2. Choose the (exercise1 Technical Writing) section of the course and select the exercise.
+3. View the (exercise1 Technical Writing) Review your solution to ensure it meets your exercise requirements.
+4. Submit the (Submit) via the course platform, either by copying and pasting it into a text box or uploading a file.
 
