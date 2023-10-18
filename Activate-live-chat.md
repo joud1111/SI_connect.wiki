@@ -18,7 +18,7 @@ You should have access to the software as an instructor.
 
 5. **write a message:** write the message to the student in the space designated for writing.
 
-6. ** Send message:** Press the “send” button to send the message.
+6. **Send message:** Press the “send” button to send the message.
 
 # **Result**
 
@@ -38,4 +38,4 @@ Suppose you're using a professional networking platform, and you want to activat
 
 5. **write a message:** write the message to the student in the space designated for writing (Hello).
 
-6. ** Send message:** press the “send” button to send the message.
+6. **Send message:** Press the “send” button to send the message.
