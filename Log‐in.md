@@ -15,17 +15,29 @@ It requires entering valid  information such as username and password.
    1. enter email and password: Enter your email and password in the required  fi. 
 
 
-   2. Check if the student at the system: Enter the student information you want to verify, such as user name or email. Click on the Search or Verify 
-      button. A message will appear confirming the student’s presence in the system, or a message stating that the student does not exist.
+  2. Check if the student at the system: Enter the student information you want to verify, such as 
+  user name or email. Click on the Search or Verify button. 
 
-   3. create barcode: You can create a barcode through an online site, then select the type of code you want, then write the text in the designated 
-      space, then click on “create barcode ” to create the barcode that will appear on the right of the screen.
+  3. display error message: If the student does not exist in the system, an error message will 
+   appear stating that the student does not exist.
 
+  4. If it exists, verify that this is the first time.
+
+  5. create barcode: You can create a barcode through an online site, then select the type of code 
+    you want, then write the text in the designated space, then click on “create barcode ” to create 
+    the barcode that will appear on the right of the screen.
+
+  5. create barcode: If this is  first time, create a barcode.
+   
+  6. display home page: If this is not the first time, the home page displays
    
    
 # Result
 
 The process of entering the login data correctly enables you to successfully access your account, as well as access the content or functions associated with your account. If it is incorrect, access is denied and you receive an error message.
+
+When you log in correctly, you can successfully access your account.
+
 
 # Example
 
