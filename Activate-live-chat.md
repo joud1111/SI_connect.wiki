@@ -16,9 +16,9 @@ You should have access to the software as an instructor.
 
 4. **Select the student:** Choose the student you want to write to.
 
-5. **write message:** write the message to student in the space designated for writing.
+5. **write a message:** write the message to the student in the space designated for writing.
 
-6. ** Send message:** press the “send” button to send the message.
+6. ** Send message:** Press the “send” button to send the message.
 
 # **Result**
 
@@ -31,11 +31,11 @@ Suppose you're using a professional networking platform, and you want to activat
 1. **Choose Course:** Begin by selecting the course where you want to activate live chat (Technical Writing).
 
 2. **Choose Class:** Within the selected course, go to the specific class where you wish to initiate live chat (class 4).
-
+    
 3. **Enable Live Chat:** Look for the "Live chat" button.
 
 4. **Select the student:** Choose the student you want to write to (Amal Fahad AL-sharif).
 
-5. **write message:** write the message to student in the space designated for writing (Hello).
+5. **write a message:** write the message to the student in the space designated for writing (Hello).
 
 6. ** Send message:** press the “send” button to send the message.
