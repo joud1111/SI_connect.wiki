@@ -35,4 +35,6 @@ The instructor and student have the necessary permissions to access absence info
  Let's consider an example scenario where both an instructor and a student want to view absence information for the course "Technical Writing 101":
 
 1. choose course: choose the(Technical Writing) course.
-2. choose class: choose the()
+2. choose class: choose the(view absence information Technical Writing ) course(class 4).
+3. check visibility: 
+4. view absence information:
