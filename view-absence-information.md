@@ -3,19 +3,19 @@
 
 # Summary
    
- Viewing absence information refers to displaying data or information related to the absence of someone, whether it is a student or an employee 
+The task is to view absence information for an instructor and a student. It involves selecting a course, checking its visibility, choosing a class, and finally viewing the absence information.
+
    
 # Prerequisites
 
-There are no basic requirements, but we need some elements or tools, such as: an attendance and leave tracking system.
+Both instructor and student must have the necessary permissions and access to attendance records.
 
 # Steps
 
    To solve the exercise, you can follow these steps:
 
 
-   1. choose a course: Choose the department or unit responsible for managing absences. This department may be part of a Human Resources or General 
-      Administration unit.
+   1. choose course: Go to the Course Management section and choose the desired course.
 
 
    2. Choose class: Select the class for which you want to view absence information. You may have options such as class or class group.
@@ -25,7 +25,9 @@ There are no basic requirements, but we need some elements or tools, such as: an
        will appear. This information can include dates of absence, number of days of absence, and reason for absence if provided.
 
 
-   4. check visibility: Access the absences system used in your organization via the web or through a dedicated application.
+   4. check visibility: The absence is visible to both the student and the teacher.
+
+
   
 # Result
 
