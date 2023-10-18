@@ -14,9 +14,9 @@ You should enroll in the chosen course.Upon successful enrollment, students gain
 ![photo_5866048582233211193_y (1)](https://github.com/joud1111/SI_connect/assets/147243966/a708a6c6-50c5-44aa-a143-69cef4c8b465)
 
 
-1. Select a course that matches your interests and goals.
+1. **Select a course that matches your interests and goals**.
 
-2. Enter live chat after enrolling in the chosen course.
+2. **Enter live chat after enrolling in the chosen course**.
 
 
 ##  **Result** 
@@ -29,8 +29,8 @@ The result is the ability to effectively communicate with an instructor through 
 ##  **Example**
 
 you want to communicate with your instructor in course (Intro to Web Development):
-1. Choose course (Select "Intro to Web Development" from available courses)
+1. **Choose course** (Select "Intro to Web Development" from available courses)
 
-2. Enter live chat (Enroll in the course and access live chat to interact with the instructor, discussing topics and asking questions)
+2. **Enter live chat** (Enroll in the course and access live chat to interact with the instructor, discussing topics and asking questions)
 
 
