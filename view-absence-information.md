@@ -18,11 +18,10 @@ Both instructor and student must have the necessary permissions and access to at
    1. choose course: Go to the Course Management section and choose the desired course.
 
 
-   2. Choose class: Select the class for which you want to view absence information. You may have options such as class or class group.
+   2. Choose class: Choose the class for which you need the absence information.
 
 
-   3. view absence information: After selecting the class and time period, the list of students registered in the class and their absence information 
-       will appear. This information can include dates of absence, number of days of absence, and reason for absence if provided.
+   3. view absence information: The absence records include dates and reasons.
 
 
    4. check visibility: The absence is visible to both the student and the teacher.
