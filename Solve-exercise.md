@@ -37,7 +37,7 @@
    5. Submit the answer: If you need to submit the answer for evaluation or correction, follow the specified submission procedures. This may include 
       submitting the answer via email or through an online learning platform.
 
-![صورة واتساب بتاريخ 1445-04-03 في 19 20 03_66931fa9](https://github.com/joud1111/SI_connect/assets/120459134/18d4a178-cf41-4317-86a6-99b0259c8071)
+
 
    These are the basic steps to solve the exercise. The detail of the process can vary depending on the system being used or the educational 
    institution. More advanced systems may provide additional user interfaces or features to make it easier to select a course, solve exercises, and 
