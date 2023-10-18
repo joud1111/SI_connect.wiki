@@ -1,13 +1,13 @@
 
-# Summary
+# **Summary**
   
 Log-in is a process carried out by a student to access his personal account .
   
-# Prerequisites
+# **Prerequisites**
 
 It requires entering valid  information such as username and password.
 
-# Steps
+# **Steps**
 
    Here are the steps to log in to your account:
 
@@ -32,14 +32,14 @@ It requires entering valid  information such as username and password.
   6. display home page: If this is not the first time, the home page displays
    
    
-# Result
+# **Result**
 
 The process of entering the login data correctly enables you to successfully access your account, as well as access the content or functions associated with your account. If it is incorrect, access is denied and you receive an error message.
 
 When you log in correctly, you can successfully access your account.
 
 
-# Example
+# **Example**
 
 When you log in to a social networking site, you enter your username and password, then click on the “Register” button. If the registration data is correct, you will be directed to your personal page on the social site. If it is incorrect, an error message will appear and you will be asked to try again.
 
