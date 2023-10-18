@@ -15,10 +15,14 @@ It requires entering valid  information such as username and password.
 
 
    1. enter email and password: Enter your email and password in the required  fi. 
+    
+  ![صورة واتساب بتاريخ 1445-04-01 في 22 30 50_739e0322](https://github.com/joud1111/SI_connect/assets/120459134/cf7b6ada-103f-4afc-b457-71f8cf902c22)
 
 
   2. Check if the student at the system: Enter the student information you want to verify, such as 
   user name or email. Click on the Search or Verify button. 
+
+  
 
   3. display error message: If the student does not exist in the system, an error message will 
    appear stating that the student does not exist.
