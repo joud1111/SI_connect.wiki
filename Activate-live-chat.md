@@ -10,6 +10,8 @@ You should have access to the software as an instructor.
 
 1. **Choose Course:** Begin by selecting the course where you want to activate live chat.
 
+![image](https://github.com/joud1111/SI_connect/blob/main/B9A7633E-AF70-40FB-9FC9-924A05B17E35.jpeg)
+
 2. **Choose Class:** Within the selected course, go to the specific class where you wish to initiate live chat.
 
 3. **Enable Live Chat:** Look for the "Live chat" button. Click on it to display the students' names.
