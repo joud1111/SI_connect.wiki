@@ -11,12 +11,21 @@ To complete this task, the instructor must have access to the course management 
 
 ## Steps
 
+![photo_5873188621765426684_y](https://github.com/joud1111/SI_connect/assets/147243966/a75141d4-ac91-42e4-8a7e-aed6e56dd3ac)
+
+
+
 1. **Choose Course**
 
+
 2. **Choose Class**:
+
    - Select the specific class from the course.
 
+
+
 3. **Choose File**: The instructor selects the file that they want to upload as the course material. If the system allows for file downloads, the process moves to step 4. If file downloads are not allowed, the process moves to step 5.
+
 
 4. **Activate Download**: If file downloads are allowed, the instructor activates the download option for the uploaded file, enabling students to access and download the material.
 
