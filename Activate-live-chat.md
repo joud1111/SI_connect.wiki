@@ -1,29 +1,41 @@
 # **Summary**
 
-Activating live chat is a quick and convenient way to engage in real-time conversations with others. In this guide, we'll show you how to enable live chat.
+The task involves allowing the instructor to activate live chat with the students.
 
 # **Prerequisites**
 
-You have access to a platform or service that offers live chat functionality.
+You should have access to the software as an instructor.
 
 # **Steps**
 
-1. **Choose Course:** Begin by selecting the course or area where you want to activate live chat. This could be a website, an app, or a communication tool.
+1. **Choose Course:** Begin by selecting the course where you want to activate live chat.
 
-2. **Choose Class:** Within the selected course or area, navigate to the specific class or section where you wish to initiate live chat. This is where you'll interact with others in real-time.
+2. **Choose Class:** Within the selected course, go to the specific class where you wish to initiate live chat.
 
-3. **Enable Live Chat:** Look for the "Enable Live Chat" or equivalent button or setting. Click on it to activate live chat functionality.
+3. **Enable Live Chat:** Look for the "Live chat" button. Click on it to display the students' names.
+
+4. **Select the student:** Choose the student you want to write to.
+
+5. **write message:** write the message to student in the space designated for writing.
+
+6. ** Send message:** press the “send” button to send the message.
 
 # **Result**
 
-Upon completing these steps, live chat will be enabled, and you can start participating in real-time conversations with other users, providing a convenient way to communicate and collaborate.
+Upon completing these steps, live chat will be enabled, and you can start live chat with students.
 
 # **Example**
 
 Suppose you're using a professional networking platform, and you want to activate live chat to connect with potential colleagues. Here's how to do it:
 
-1. **Choose Course:** Access the professional networking platform and select the specific area or network where you want to engage in live chat.
+1. **Choose Course:** Begin by selecting the course where you want to activate live chat (Technical Writing).
 
-2. **Choose Class:** Within that network, navigate to a relevant section, such as "Networking Events" or "Community Discussions."
+2. **Choose Class:** Within the selected course, go to the specific class where you wish to initiate live chat (class 4).
 
-3. **Enable Live Chat:** Look for the "Enable Live Chat" or "Start Chatting" button, and click on it. This will open a chat window, allowing you to communicate with others in real time.
+3. **Enable Live Chat:** Look for the "Live chat" button.
+
+4. **Select the student:** Choose the student you want to write to (Amal Fahad AL-sharif).
+
+5. **write message:** write the message to student in the space designated for writing (Hello).
+
+6. ** Send message:** press the “send” button to send the message.
