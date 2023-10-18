@@ -20,7 +20,7 @@ in this section you will be able to view a specific group within a course and cl
 
 2. **Choose Class**
 
-3. View Group
+3. **View Group**
 
 ## Result:
 
