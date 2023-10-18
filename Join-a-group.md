@@ -14,13 +14,14 @@ You must be logged into your account and have access to the course where the gro
 
 2. **Open Group:** After selecting the course, go to the “group” section, where you can find a list of available groups.
 
+![image](https://github.com/joud1111/SI_connect/blob/main/6F492840-C0EA-464F-8977-05FF58750CFD.jpeg)
+
 3. **Join Group:** Locate the specific group you wish to join and click on the "Join" button.
 
 ![image](https://github.com/joud1111/SI_connect/blob/main/1BF21043-5ED7-44B3-AA4E-5DB086B97B23.jpeg)
 
 4. A check mark (✓) will appear to the right of the button to ensure joining.
 
-![image](https://github.com/joud1111/SI_connect/blob/main/6F492840-C0EA-464F-8977-05FF58750CFD.jpeg)
 
 ##  **Result**
 
