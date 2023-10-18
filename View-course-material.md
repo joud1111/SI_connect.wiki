@@ -10,7 +10,7 @@ You must be logged into your account and have access to the course materials.
 
 1. **Choose Course:** Begin by selecting the course you want to access.
 
-![image](https://github.com/joud1111/SI_connect/blob/main/B1A9D959-1AF7-4F40-9C19-2491A9A07340.jpeg)
+![image](https://github.com/joud1111/SI_connect/blob/main/B9A7633E-AF70-40FB-9FC9-924A05B17E35.jpeg)
 
 2. **Student or Instructor:** If you are an instructor, proceed to step 3. If you are a student, move directly to step 4.
 
