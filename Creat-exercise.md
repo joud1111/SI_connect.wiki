@@ -22,7 +22,7 @@ The task is to create an exercise for a specific course and class. You have the 
 
 4. **Determine Auto-Correct**:
    - Decide whether you want to enable the auto-correct feature for the exercise.
-   - If yes, enter the correct answer for the exercise and save the changes.
+   - If yes, enter the correct answer for the exercise.
    - If no, skip to step 5.
 
 5. **Create Exercise**:
@@ -33,8 +33,7 @@ After completing these steps, you will have successfully created an exercise for
 The exercise will either have an auto-correct feature enabled with a correct answer or will not have auto-correction.
 
 ## Example:
-Let's say you are an instructor using an online learning platform to teach a (Technical Writing) course. 
-You want to create an exercise for the class "Technical Writing 101." Here's how you can complete the task:
+Let's say you are an instructor and You want to create an exercise for the class "Technical Writing 101.
 
 1. **Choose Course**:
       - Choose the (Technical Writing) course.
@@ -48,7 +47,7 @@ You want to create an exercise for the class "Technical Writing 101." Here's how
 
 4. **Determine Auto-Correct**:
     - Decide whether you want to enable the auto-correct feature for the exercise.
-    - If yes, enter the correct answer for the exercise and save the changes(yes, Technical writing communicates complex technical information 
+    - If yes, enter the correct answer for the exercise (Technical writing communicates complex technical information 
     clearly and concisely to a specific audience).
     - If no, skip to step 5.
 
