@@ -24,6 +24,9 @@ This task involves setting the absence information to be visible for a specific 
   3. **Set Absence Information Visible**:
      - Enable the setting to make the absence information visible for the chosen class.
 
+![photo_5875394336580026825_y](https://github.com/joud1111/SI_connect/assets/147243966/47cb133f-c54d-4df9-82dd-bc48a0fa9d5c)
+
+
 
 ![photo_5866048582233211140_x](https://github.com/joud1111/SI_connect/assets/147243966/d5044021-5995-4c62-97f1-bae58039f709)
 
