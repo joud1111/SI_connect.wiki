@@ -51,3 +51,13 @@ After completing the above steps, the student will either successfully log in to
 4. check if is the first time: 
        - Check (Create a barcode) By clicking on the following website link(barcode)
        -  If it is not the first time, the (home page is displayed to the student).
+
+
+
+
+
+[Click Here To Know : How To Communicate with instructor by live chat](https://github.com/joud1111/SI_connect/wiki/cummunicate-with-instructor-by-live-chat)
+
+[Click Here To Know : How To Join group](https://github.com/joud1111/SI_connect/wiki/Join-a-group)
+
+[Click Here To Know :How To Solve exercise](https://github.com/joud1111/SI_connect/wiki/Solve-exercise)
