@@ -25,6 +25,7 @@ You should have access to the software as an instructor.
 After completing these steps, you will have successfully created a list to help you stay organized and focused on your tasks.
 
 ## **Example**
+![image](https://github.com/joud1111/SI_connect/blob/main/Picture2.png)
 
 1. **Choose Course:** Start by selecting the course where you want to create a list (Technical Writing) course.
 
