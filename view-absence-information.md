@@ -24,6 +24,7 @@ The instructor and student have the necessary permissions to access absence info
 
    4. check visibility: The absence is visible to both the student and the instructor.
 
+![صورة واتساب بتاريخ 1445-04-04 في 19 40 19_36fc1965](https://github.com/joud1111/SI_connect/assets/120459134/8ea1e17c-6af9-4758-99bb-2e07931a5da3)
 
   
 # Result
