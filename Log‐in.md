@@ -24,7 +24,7 @@ It requires entering valid  information such as username and password.
   ![صورة واتساب بتاريخ 1445-04-01 في 22 30 50_739e0322](https://github.com/joud1111/SI_connect/assets/120459134/cf7b6ada-103f-4afc-b457-71f8cf902c22)
 
 
-  2. Check if the student at the system: Check if the student at the system: The entered data matches the student’s information in the system.
+  2. Check if the student at the system: The entered data matches the student’s information in the system.
 
   
 
