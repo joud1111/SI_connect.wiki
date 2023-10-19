@@ -21,7 +21,8 @@ This task involves the instructor and student viewing an exercise. The steps inc
 
    3. view exercise: Click on the exercise you want to watch. 
 
-![صورة واتساب بتاريخ 1445-04-04 في 20 03 22_315bbe11](https://github.com/joud1111/SI_connect/assets/120459134/9b6a5ea4-cd6b-424a-935e-b441ef465a95)
+![صورة واتساب بتاريخ 1445-04-05 في 01 42 14_c1df7d85](https://github.com/joud1111/SI_connect/assets/120459134/3542bae8-27af-4761-9a29-678bb7734f71)
+
 
 
 # Result
