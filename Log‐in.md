@@ -60,4 +60,4 @@ After completing the above steps, the student will either successfully log in to
 
 [Click Here To Know : How To Join group](https://github.com/joud1111/SI_connect/wiki/Join-a-group)
 
-[Click Here To Know :How To Solve exercise](https://github.com/joud1111/SI_connect/wiki/Solve-exercise)
+[Click Here To Know : How To Solve exercise](https://github.com/joud1111/SI_connect/wiki/Solve-exercise)
