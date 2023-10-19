@@ -51,4 +51,23 @@ you will have successfully created a new group within the chosen course and clas
 3. **Create Group**:
      - locate the option to create a new group (create group).
      - write the number of groups you want to create (4 groups).
-.
+
+
+[Click Here To Know : How To Set absence information visible](https://github.com/joud1111/SI_connect/wiki/set-absence-information-visible)
+
+[Click Here To Know : How To View group](https://github.com/joud1111/SI_connect/wiki/View-group) 
+
+[Click Here To Know : How To Create exercise](https://github.com/joud1111/SI_connect/wiki/Creat-exercise) 
+
+[Click Here To Know : How To Upload course material](https://github.com/joud1111/SI_connect/wiki/Upload-course-material)
+
+[Click Here To Know : How To Create list](https://github.com/joud1111/SI_connect/wiki/Create-a-list)
+
+[Click Here To Know : How To Activate live chat](https://github.com/joud1111/SI_connect/wiki/Activate-live-chat)
+
+[Click Here To Know : How To Disable live chat](https://github.com/joud1111/SI_connect/wiki/Disable-live-chat)
+
+[Click Here To Know : How To Take attendance](https://github.com/joud1111/SI_connect/wiki/Take-attendance)
+
+
+
