@@ -1,5 +1,5 @@
 1. **What is the minimum password length required for the software?**
-   - The minimum password length is eight characters.
+   - The minimum password length is eight characters. It should start with a capital letter and include numbers.
 
 2. **Where can I find the downloaded files?**
    - The downloaded files are typically saved in the "Downloads" folder on your computer.
