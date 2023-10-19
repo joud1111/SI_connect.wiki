@@ -37,5 +37,5 @@ The instructor and student have the necessary permissions to access absence info
 
 1. choose course: choose the(Technical Writing) course.
 2. choose class: choose the(view absence information Technical Writing ) course(class 4).
-3. check visibility: 
-4. view absence information:
+3. check visibility: The (student and instructor) can see information about absences.
+4. view absence information: Click on the (absences icon) to show the absence to the student and teacher.
