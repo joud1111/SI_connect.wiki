@@ -35,7 +35,7 @@ It requires entering valid  information such as username and password.
   5. create barcode: If it's the first time, generate barcode for the student.
 
    
-  6. display home page: If it's the first time, generate barcode for the student.
+  6. display home page: If it is not the first time,  go directly to the home page
    
    
 # **Result**
