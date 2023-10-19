@@ -52,6 +52,6 @@ Let's say you are an instructor and You want to create an exercise for the class
     - If no, skip to step 5.
 
 5. **Create Exercise**:
-   - The exercise will be created (Technical writing exercise).
+   - The exercise will be created (Technical writing 101 - exercise1).
 
 
