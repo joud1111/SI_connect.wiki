@@ -31,7 +31,7 @@ Before trying to solve the exercise, make sure you have the following:
    5. Send answer: Submit your answer by clicking on the “Submit” button.
 
 
-![صورة واتساب بتاريخ 1445-04-04 في 18 48 00_8d46520d](https://github.com/joud1111/SI_connect/assets/120459134/22016a04-3a24-4905-b4c1-96e9f778b726)
+![صورة واتساب بتاريخ 1445-04-04 في 18 57 15_6299b451](https://github.com/joud1111/SI_connect/assets/120459134/1ab9bc0d-e25e-42f6-b34f-3c9b5910c2a2)
 
 
 
