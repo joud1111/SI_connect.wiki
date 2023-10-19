@@ -56,3 +56,8 @@ Upon completing these steps, you will have successfully viewed the course materi
 4. **View Course Material:** In the course menu, click on the "Course Material" section. Here, you can access the file (Introduction to software documentation).
 
 5. **Download Option:** You notice a "Download" button. Click on it to save the file notes to your device for offline access.
+
+
+ [How To View absence information](https://github.com/joud1111/SI_connect/wiki/view-absence-information) 
+
+ [How To View exercise](https://github.com/joud1111/SI_connect/wiki/view-exercise)
