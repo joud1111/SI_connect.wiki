@@ -58,6 +58,6 @@ Upon completing these steps, you will have successfully viewed the course materi
 5. **Download Option:** You notice a "Download" button. Click on it to save the file notes to your device for offline access.
 
 
- [How To View absence information](https://github.com/joud1111/SI_connect/wiki/view-absence-information) 
+ [Click Here To Know : How To View absence information](https://github.com/joud1111/SI_connect/wiki/view-absence-information) 
 
- [How To View exercise](https://github.com/joud1111/SI_connect/wiki/view-exercise)
+ [Click Here To Know : How To View exercise](https://github.com/joud1111/SI_connect/wiki/view-exercise)
