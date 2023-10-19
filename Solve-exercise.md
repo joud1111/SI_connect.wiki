@@ -49,3 +49,9 @@ Let's go through an example to illustrate the steps:
 3. View the (exercise1 Technical Writing) Review your solution to ensure it meets your exercise requirements.
 4. Submit the (Submit) via the course platform, either by copying and pasting it into a text box or uploading a file.
 
+[Click Here To Know : How To Log-in](https://github.com/joud1111/SI_connect/wiki/Log%E2%80%90in)
+
+[Click Here To Know : How To Communicate with instructor by live chat](https://github.com/joud1111/SI_connect/wiki/cummunicate-with-instructor-by-live-chat)
+
+[Click Here To Know : How To Join group](https://github.com/joud1111/SI_connect/wiki/Join-a-group)
+
