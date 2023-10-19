@@ -9,10 +9,9 @@ The task is to create an exercise for a specific course and class. You have the 
 
 ## Steps:
 
-![photo_5875394336580026825_y](https://github.com/joud1111/SI_connect/assets/147243966/65ec12b0-9ef8-4a3d-b186-8fc3ac355484)
+![photo_5877646136393712528_y](https://github.com/joud1111/SI_connect/assets/147243966/fd1a9176-6ca8-4aee-a206-a364008b1748)
 
 
-![photo_5866048582233211175_y](https://github.com/joud1111/SI_connect/assets/147243966/f1843486-a943-44f5-8e88-f0b30ed50117)
 
 
 1. **Choose Course**.
