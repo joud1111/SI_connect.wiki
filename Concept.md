@@ -52,4 +52,5 @@ What Student Instructor Connect Is:
 
 #  Example 
 As an instructor, follow the smartArt to activate live chat 
+
 ![image](https://github.com/joud1111/SI_connect/blob/main/Picture3.png)
