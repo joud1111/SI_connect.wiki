@@ -38,3 +38,19 @@ you will be able to view group within the chosen course and class.
 3. **View Group**:
    - Once the course and class are selected, choose (view group).
    - Find the specific group you wish to view and click on it (Technical Writing - class 4).
+
+[Click Here To Know : How To Set absence information visible](https://github.com/joud1111/SI_connect/wiki/set-absence-information-visible)
+
+[Click Here To Know : How To Create group](https://github.com/joud1111/SI_connect/wiki/Creat-group)
+
+[Click Here To Know : How To Create exercise](https://github.com/joud1111/SI_connect/wiki/Creat-exercise) 
+
+[Click Here To Know : How To Upload course material](https://github.com/joud1111/SI_connect/wiki/Upload-course-material)
+
+[Click Here To Know : How To Create list](https://github.com/joud1111/SI_connect/wiki/Create-a-list)
+
+[Click Here To Know : How To Activate live chat](https://github.com/joud1111/SI_connect/wiki/Activate-live-chat)
+
+[Click Here To Know : How To Disable live chat](https://github.com/joud1111/SI_connect/wiki/Disable-live-chat)
+
+[Click Here To Know : How To Take attendance](https://github.com/joud1111/SI_connect/wiki/Take-attendance)
