@@ -34,3 +34,9 @@ This task involves the instructor and student viewing an exercise. The steps inc
 1. choose the (Technical writing) course.
 2. Choose the(class 4). 
 3. view  the  (Exercise 1 exercise to Technical Writing).
+
+
+ [How To View course material](https://github.com/joud1111/SI_connect/wiki/View-course-material)
+
+ [How To View absence information](https://github.com/joud1111/SI_connect/wiki/view-absence-information) 
+
