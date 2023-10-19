@@ -36,7 +36,7 @@ This task involves the instructor and student viewing an exercise. The steps inc
 3. view  the  (Exercise 1 exercise to Technical Writing).
 
 
- [How To View course material](https://github.com/joud1111/SI_connect/wiki/View-course-material)
+ [Click Here To Know : How To View course material](https://github.com/joud1111/SI_connect/wiki/View-course-material)
 
- [How To View absence information](https://github.com/joud1111/SI_connect/wiki/view-absence-information) 
+ [Click Here To Know : How To View absence information](https://github.com/joud1111/SI_connect/wiki/view-absence-information) 
 
