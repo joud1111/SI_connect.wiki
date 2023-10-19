@@ -20,21 +20,18 @@ Before trying to solve the exercise, make sure you have the following:
 
    1. Choose course: Choose the course that contains the exercise you want to solve.
 
-![صورة واتساب بتاريخ 1445-04-03 في 19 21 52_6e072195](https://github.com/joud1111/SI_connect/assets/120459134/3346329b-9bf7-4f48-9380-69033b204d9c)
 
    2. Choose exercise: Go to the exercise section and choose the exercise you want to solve.
 
-![صورة واتساب بتاريخ 1445-04-03 في 19 20 02_4b62961c](https://github.com/joud1111/SI_connect/assets/120459134/b30511c3-8ee2-47a1-880c-091e89babef2)
-
   4. View the exercise: view the exercise and make sure it is completed.
-
-![صورة واتساب بتاريخ 1445-04-03 في 19 20 03_2e75eddf](https://github.com/joud1111/SI_connect/assets/120459134/bc43b548-b663-42ed-ab5b-d14ebf97ef77)
-
 
   3. Solve exercise: Read the exercise instructions carefully and understand the requirements.
 
 
    5. Send answer: Submit your answer by clicking on the “Submit” button.
+
+
+![صورة واتساب بتاريخ 1445-04-04 في 18 48 00_8d46520d](https://github.com/joud1111/SI_connect/assets/120459134/22016a04-3a24-4905-b4c1-96e9f778b726)
 
 
 
