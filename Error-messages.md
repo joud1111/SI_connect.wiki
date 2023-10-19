@@ -4,6 +4,6 @@
 
 * **File Download Error:** When the student attempts to download a file from the course material, but the instructor has made the file non-downloadable, an error message will be displayed showing that the student is unable to download the file.
 
-* ** Error:** When the instructor attendances the student by scanning his barcode, an error message will appear if the student is not registered.
+* **Attendance Error:** When the instructor attendances the student by scanning his barcode, an error message will appear if the student is not registered.
 
-* **Attendance Access Error:** An error message may appear for students when they attempt to view attendance information. This message informs the student that they are unable to access the attendance details as it has been restricted by the instructor.
+* **Attendance Information Access Error:** An error message may appear for students when they attempt to view attendance information. This message informs the student that they are unable to access the attendance details as it has been restricted by the instructor.
