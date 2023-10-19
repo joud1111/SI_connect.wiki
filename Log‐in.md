@@ -34,7 +34,8 @@ It requires entering valid  information such as username and password.
 
   5. create barcode: If it's the first time, generate barcode for the student.
 
-   
+![264D5479-4955-466D-9481-E0676F6EEB38](https://github.com/joud1111/SI_connect/assets/132698002/bc527124-77c8-4e0a-a203-0d872f43bebf)
+
   6. display home page: If it is not the first time,  go directly to the home page.
    
    
