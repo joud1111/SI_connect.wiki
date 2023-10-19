@@ -11,7 +11,7 @@ To complete this task, the instructor must have access to the course management 
 
 ## Steps
 
-![photo_5873188621765426684_y](https://github.com/joud1111/SI_connect/assets/147243966/a75141d4-ac91-42e4-8a7e-aed6e56dd3ac)
+![photo_5875394336580026808_y](https://github.com/joud1111/SI_connect/assets/147243966/e3a92282-2aaf-4bfa-9bb2-ea4a44736d89)
 
 
 
@@ -24,7 +24,7 @@ To complete this task, the instructor must have access to the course management 
 
 
 
-3. **Choose File**: The instructor selects the file that they want to upload as the course material. If the system allows for file downloads, the process moves to step 4. If file downloads are not allowed, the process moves to step 5.
+3. **Choose File**: The instructor selects the file that they want to upload as the course material. If you wish to enable downloading, move to step 4 and activate the download. Enabling downloading will provide students with the option to download the file. If you do not wish to allow downloading, moves to step 5
 
 
 4. **Activate Download**: If file downloads are allowed, the instructor activates the download option for the uploaded file, enabling students to access and download the material.
@@ -34,7 +34,7 @@ To complete this task, the instructor must have access to the course management 
 
 ## Result
 
-By completing this task, the instructor successfully uploads the course material for the chosen course and class. Students can then access and download the material if the download option is activated.
+By completing this task, the instructor successfully uploads the course material for the chosen course and class. Students can access and download the material if the download option is activated.
 
 ## Example
 
@@ -42,12 +42,12 @@ By completing this task, the instructor successfully uploads the course material
    - Choose the (Technical Writing) course.
 
 2. **Choose Class**:
-   - Select the specific class from the (Technical Writing) course (class 4).
+   - Select the specific class from the Technical Writing course (class 6).
 
 
-3. **Choose File**: The instructor selects the file that they want to upload as the course material (Chapter1 - Technical Writing).
+3. **Choose File**: The instructor selects the file that they want to upload as the course material (Chapter2 - software documentation writing process).
 
-4. **Activate Download**: If file downloads are allowed, the instructor activates the download option for the uploaded file (Download avaliable).
+4. **Activate Download**: If file downloads are allowed, activate the download option for the uploaded file (allow download).
 
-5. **Upload Course Material**: In this step, the instructor successfully uploads the chosen file(Chapter1 - Technical Writing), making it available for students to access within the selected course and class (Technical Writing) course (class 4). 
+5. **Upload Course Material**: In this step, the instructor successfully uploads the chosen file(Chapter2 - software documentation writing process) making it available for students to access within the selected Technical Writing course class 6. 
 
