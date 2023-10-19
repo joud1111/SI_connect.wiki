@@ -21,7 +21,6 @@ It requires entering valid  information such as username and password.
 
    1. enter email and password: Enter your email and password in the required  field.
     
-  ![صورة واتساب بتاريخ 1445-04-01 في 22 30 50_739e0322](https://github.com/joud1111/SI_connect/assets/120459134/cf7b6ada-103f-4afc-b457-71f8cf902c22)
 
 
   2. Check if the student at the system: The entered data matches the student’s information in the system.
@@ -34,7 +33,6 @@ It requires entering valid  information such as username and password.
 
   5. create barcode: If it's the first time, generate barcode for the student.
 
-![264D5479-4955-466D-9481-E0676F6EEB38](https://github.com/joud1111/SI_connect/assets/132698002/bc527124-77c8-4e0a-a203-0d872f43bebf)
 
   6. display home page: If it is not the first time,  go directly to the home page.
    
