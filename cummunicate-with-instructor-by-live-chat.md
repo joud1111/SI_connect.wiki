@@ -11,7 +11,7 @@ You should enroll in the chosen course.Upon successful enrollment, students gain
 
 ## **Steps**
 
-![photo_5875394336580026828_y](https://github.com/joud1111/SI_connect/assets/147243966/589a63dd-b505-4306-807c-b2911f586b5b)
+![photo_5877646136393712445_y](https://github.com/joud1111/SI_connect/assets/147243966/b42e1585-549d-48cb-9e2d-a4aab39249c5)
 
 
 1. **Select a course that matches your interests and goals**.
