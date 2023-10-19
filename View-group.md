@@ -13,7 +13,7 @@ in this section you will be able to view a specific group within a course and cl
 
 ## Steps
 
-![photo_5868300382046895677_y](https://github.com/joud1111/SI_connect/assets/147243966/9d1c21b7-5a0a-408d-85f9-9ad5cc1a172e)
+![photo_5877646136393712456_y](https://github.com/joud1111/SI_connect/assets/147243966/0b46d149-2b6e-4e7e-8aaf-04b3dfcae5eb)
 
 
 1. **Choose Course**
