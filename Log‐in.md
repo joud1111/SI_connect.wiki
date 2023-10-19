@@ -48,3 +48,8 @@ After completing the above steps, the student will either successfully log in to
 # **Example**
 
 1. enter (email) and (password).
+2. check if is student at the system: When the (student) enters the email and password, it becomes clear whether he is in the system or not.
+3. display error message: When the (student) enters the email and password, it becomes clear that it does not exist in the system, and an error message appears.
+4. check if is the first time: 
+       - Check (Create a barcode) By clicking on the following website link(barcode)
+       -  If it is not the first time, the (home page is displayed to the student).
