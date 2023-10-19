@@ -17,15 +17,13 @@ This task involves the instructor and student viewing an exercise. The steps inc
 
    1. choose course: Choose the desired course from the available options. 
 
-![صورة واتساب بتاريخ 1445-04-03 في 19 21 52_6e072195](https://github.com/joud1111/SI_connect/assets/120459134/13932f50-5421-4e5d-b78d-b719e8e83b59)
-
-
    2. Choose class: choose the appropriate class related to the chosen course.
 
-![صورة واتساب بتاريخ 1445-04-03 في 19 42 03_f459f929](https://github.com/joud1111/SI_connect/assets/120459134/803cab3f-f5c1-4d83-8e49-fbea663d039b)
-
    3. view exercise: Click on the exercise you want to watch. 
-   
+
+![صورة واتساب بتاريخ 1445-04-04 في 20 03 22_315bbe11](https://github.com/joud1111/SI_connect/assets/120459134/9b6a5ea4-cd6b-424a-935e-b441ef465a95)
+
+
 # Result
 
  The instructor and student were able to  view the exercise in the course and class.
