@@ -26,7 +26,7 @@ Before trying to solve the exercise, make sure you have the following:
 
 ![صورة واتساب بتاريخ 1445-04-03 في 19 20 02_4b62961c](https://github.com/joud1111/SI_connect/assets/120459134/b30511c3-8ee2-47a1-880c-091e89babef2)
 
-  4. View the exercise: Check your solution for accuracy and completeness.
+  4. View the exercise: view the exercise and make sure it is completed.
 
 ![صورة واتساب بتاريخ 1445-04-03 في 19 20 03_2e75eddf](https://github.com/joud1111/SI_connect/assets/120459134/bc43b548-b663-42ed-ab5b-d14ebf97ef77)
 
