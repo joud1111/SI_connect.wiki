@@ -39,3 +39,10 @@ Upon completing these steps, you will become a member of the chosen group.
 3. **Join Group:** Locate the specific group you wish to join and click on the "Join" button.
 
 4. A check mark (✓) will appear to the right of the button to ensure joining(join ✓).
+
+
+[Click Here To Know : How To Log-in](https://github.com/joud1111/SI_connect/wiki/Log%E2%80%90in)
+
+[Click Here To Know : How To Communicate with instructor by live chat](https://github.com/joud1111/SI_connect/wiki/cummunicate-with-instructor-by-live-chat)
+
+[Click Here To Know : How To Solve exercise](https://github.com/joud1111/SI_connect/wiki/Solve-exercise)
