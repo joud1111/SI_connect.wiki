@@ -34,3 +34,8 @@ you want to communicate with your instructor in course (Intro to Web Development
 2. **Enter live chat** (Enroll in the course and access live chat to interact with the instructor, discussing topics and asking questions)
 
 
+[Click Here To Know : How To Log-in](https://github.com/joud1111/SI_connect/wiki/Log%E2%80%90in)
+
+[Click Here To Know : How To Join group](https://github.com/joud1111/SI_connect/wiki/Join-a-group)
+
+[Click Here To Know : How To Solve exercise](https://github.com/joud1111/SI_connect/wiki/Solve-exercise)
