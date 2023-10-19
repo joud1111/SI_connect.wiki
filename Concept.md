@@ -51,3 +51,4 @@ What Student Instructor Connect Is:
 
 
 #  Example 
+As an instructor, follow the smartArt to activate live chat 
