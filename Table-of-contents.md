@@ -61,7 +61,7 @@ Is a user-friendly software that simplifies tasks for instructors and students. 
 >
 >> [Reference-Error messages](https://github.com/joud1111/SI_connect/wiki/Reference-%E2%80%90-Error-messages)
 >
->> [Reference-Frequency Asked Questions](https://github.com/joud1111/SI_connect/wiki/Reference-%E2%80%90-Frequency-Asked-Questions)
+>> [Reference-Frequently Asked Questions](https://github.com/joud1111/SI_connect/wiki/Reference-%E2%80%90-Frequently-Asked-Questions)
 >
 >> [Reference-Related Tasks](https://github.com/joud1111/SI_connect/wiki/Reference-%E2%80%90-Related-Tasks)
 
