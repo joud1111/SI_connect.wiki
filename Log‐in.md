@@ -18,24 +18,17 @@ It requires entering valid  information such as username and password.
 
    Here are the steps to log in to your account:
 
+1. **Enter your email and password:** Provide your email and password in the required fields.
 
-   1. enter email and password: Enter your email and password in the required  field.
-    
+2. **Check if you're a registered student:** The system will verify if your entered data matches the student's information in the system.
 
+3. **Display an error message:** If the entered data doesn't match, you'll see an error message indicating that your login information is incorrect.
 
-  2. Check if the student at the system: The entered data matches the student’s information in the system.
+4. **Check if it's your first time:** The system will check if this is your first time logging in.
 
-  
+5. **Generate a barcode:** If it's your first time, the system will create a barcode for you.
 
-  3. display error message: The entered data does not match  display an error message indicating that the login information is incorrect.
-
-  4. check if is the first time: check if it's the student's first time logging in.
-
-  5. create barcode: If it's the first time, generate barcode for the student.
-
-
-  6. display home page: If it is not the first time,  go directly to the home page.
-   
+6. **Access the home page:** If it's not your first time, you'll be directed to the home page directly.
    
 ## **Result**
 
@@ -46,11 +39,15 @@ After completing the above steps, the student will either successfully log in to
 ## **Example**
 
 1. enter (email) and (password).
-2. check if is student at the system: When the (student) enters the email and password, it becomes clear whether he is in the system or not.
-3. display error message: When the (student) enters the email and password, it becomes clear that it does not exist in the system, and an error message appears.
+
+2. **check if is student at the system:** When the (student) enters the email and password, it becomes clear whether he is in the system or not.
+
+3. **display error message:** When the (student) enters the email and password, it becomes clear that it does not exist in the system, and an error message appears.
+
 4. check if is the first time: 
-       - Check (Create a barcode) By clicking on the following website link(barcode)
-       -  If it is not the first time, the (home page is displayed to the student).
+
+*  Check (Create a barcode) By clicking on the following website link(barcode)
+*  If it is not the first time, the (home page is displayed to the student).
 
 
 
