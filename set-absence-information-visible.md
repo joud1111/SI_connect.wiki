@@ -2,7 +2,7 @@
 
 ## **Summary**
 
-This task involves setting the absence information to be visible for a specific course and class. By completing this task, the instructor will be able to make the absence information visible for the selected course and class.
+This task involves setting the absence information to be visible for a specific course and class. Completing this task makes absence information visible for the chosen course and class.
 
 ## **Prerequisites**
 
