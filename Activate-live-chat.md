@@ -36,7 +36,7 @@ You must have access to the software as an instructor and be registered for the 
 
 ## **Result**
 
-Upon completing these steps, live chat will be enabled, and you can start live chat with students.
+Upon completing these steps, live chat will be enabled, and you can start to live chat with students.
 
 ## **Example**
 
