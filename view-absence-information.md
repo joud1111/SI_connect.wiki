@@ -3,9 +3,8 @@
 
 # Summary
    
-The task is to view absence information for an instructor and a student. It involves selecting a course, checking its visibility, choosing a class, and finally viewing the absence information.
+The task is to view absence information for an instructor and a student.
 
-   
 # Prerequisites
 
 The instructor and student have the necessary permissions to access absence information.
