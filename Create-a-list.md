@@ -29,11 +29,11 @@ After completing these steps, you will have successfully created a list to help 
 ## **Example**
 ![image](https://github.com/joud1111/SI_connect/blob/main/Picture2.png)
 
-1. **Choose Course:** Start by selecting the course where you want to create a list (Technical Writing) course.
+1. **Choose Course:** (Technical Writing) course.
 
-2. **Choose Class:** Within the selected course, Go to the specific class where you want to create the list (class 4).
+2. **Choose Class:** (class 4).
 
-3. **Create List:** Look for the "Create List" button, and click on it.
+3. **Create List:** click on  the "Create List" button. 
 
 [Click Here To Know : How To Set absence information visible](https://github.com/joud1111/SI_connect/wiki/set-absence-information-visible)
 
