@@ -1,5 +1,8 @@
 # Student Instructor Connect
 
+Is a user-friendly software that simplifies tasks for instructors and students. With efficient attendance management and smooth communication, it improves the learning experience.
+
+
 ##  [Concept](https://github.com/joud1111/SI_connect/wiki/Concept)
 
 ##  Task
