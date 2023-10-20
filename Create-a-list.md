@@ -18,9 +18,11 @@ You should have access to the software as an instructor.
 
 ![image](https://github.com/joud1111/SI_connect/blob/main/9C31548D-1F2D-4641-B8DA-7802E1CBB43A.jpeg)
 
-3. **Create List:** In the chosen class, Click on the "Create List" button to initiate the list creation process.
+3. **Create List:** In the chosen class, Click the "Create List" button to start the list creation and uploading process.
 
 ![image](https://github.com/joud1111/SI_connect/blob/main/80BFE015-49CC-4F7F-8D1E-02057075C4E3.jpeg)
+
+![66366C3E-B84D-4A35-B48D-E8D9B040F8BC](https://github.com/joud1111/SI_connect/assets/132698002/7afb7b7e-66a1-420a-b282-9d8ae207f273)
 
 ## **Result**
 
