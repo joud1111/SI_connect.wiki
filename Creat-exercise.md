@@ -54,7 +54,7 @@ Let us say you are an instructor and You want to create an exercise for the clas
     - If no, skip to step 5.
 
 5. **Create Exercise**:
-   - The exercise will be created (Technical writing 101 - exercise1).
+   - You create the exercise (Technical writing 101 - exercise1).
 
 
 [Click Here To Know : How To Set absence information visible](https://github.com/joud1111/SI_connect/wiki/set-absence-information-visible)
