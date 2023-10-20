@@ -40,7 +40,7 @@ Before trying to solve the exercise, make sure you have the following:
 
 Let us go through an example:
 
-1. **Choose course:** Select the course containing the exercise you wish to solve (Math subject).
+1. **Choose a course:** Select the course containing the exercise you wish to solve (Math subject).
  
 2. **Choose exercise:** Go to the exercise section and choose the exercise you want to solve (exercise1).
 
