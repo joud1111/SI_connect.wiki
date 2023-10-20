@@ -40,3 +40,4 @@ These tasks are interconnected as the instructor's actions in activating or disa
 These tasks are interconnected as the successful completion of the instructor's task in setting the absence information to be visible enables students to proceed with the task of viewing the absence information. The instructor's action directly impacts the availability and accessibility of absence information for students.
 
 
+ [Click Here To See All References](https://github.com/joud1111/SI_connect/wiki/Reference)
