@@ -18,17 +18,17 @@ Before trying to solve the exercise, make sure you have the following:
    Follow these steps to solve an exercise:
 
 
-   1. Choose course: Choose the course that contains the exercise you want to solve.
+   1. **Choose course:** Choose the course that contains the exercise you want to solve.
 
 
-   2. Choose exercise: Go to the exercise section and choose the exercise you want to solve.
+   2. **Choose exercise:** Go to the exercise section and choose the exercise you want to solve.
 
-  4. View the exercise: view the exercise and make sure it is completed.
+  4. **View the exercise:** view the exercise and make sure it is completed.
 
-  3. Solve exercise: Read the exercise instructions carefully and understand the requirements.
+  3. **Solve exercise:** Read the exercise instructions carefully and understand the requirements.
 
 
-   5. Send answer: Submit your answer by clicking on the “Submit” button.
+   5. **Send answer:** Submit your answer by clicking on the “Submit” button.
 
 
 ![صورة واتساب بتاريخ 1445-04-05 في 01 39 39_4a4a68fd](https://github.com/joud1111/SI_connect/assets/120459134/28b19164-124c-4c16-9bcb-fc640e92d7ae)
@@ -42,7 +42,7 @@ Before trying to solve the exercise, make sure you have the following:
 
 # Example
 
-Let's go through an example to illustrate the steps:
+Let us go through an example to illustrate the steps:
 
 1. Choose the (Technical Writing) course.
 2. Choose the (exercise1 Technical Writing) section of the course and select the exercise.
