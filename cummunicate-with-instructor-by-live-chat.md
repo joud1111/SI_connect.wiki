@@ -34,7 +34,7 @@ The result is the ability to effectively communicate with an instructor through 
 you want to communicate with your instructor in course (Intro to Web Development):
 1. **Choose course** (Select "Intro to Web Development" from available courses)
 
-2. **Enter live chat** (Enroll in the course and access live chat to interact with the instructor, discussing topics and asking questions)
+2. **Live Chat:** Click on the "Live chat" button, then you can write a message to your instructor (Hello).
 
 
 [Click Here To Know : How To Log-in](https://github.com/joud1111/SI_connect/wiki/Log%E2%80%90in)
