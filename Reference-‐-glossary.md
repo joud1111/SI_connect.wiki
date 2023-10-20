@@ -39,3 +39,5 @@
 18. **View absence information**: The capability for students to view their attendance records and track their attendance status for the chosen course and class.
 
 19. **View exercise**: The ability for students to view the exercise or assignment assigned for the chosen course and class. This allows students to understand the requirements and instructions of the task.
+
+20. **Interdependent**: Refers to tasks, actions, or entities that rely on each other for successful completion. 
