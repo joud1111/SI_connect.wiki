@@ -28,7 +28,7 @@ The task is to create an exercise for a specific course and class. You have the 
    - If not, proceed to step 5.
 
 5. **Create Exercise**:
-   - You will create the exercise.
+   - You create the exercise.
 
 ## Result:
 After completing these steps, you will have successfully created an exercise for the chosen course and class.
