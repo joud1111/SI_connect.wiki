@@ -31,8 +31,8 @@ The task is to create an exercise for a specific course and class. You have the 
    - You create the exercise.
 
 ## Result:
-After completing these steps, you will have successfully created an exercise for the chosen course and class.
-The exercise will either have auto-correct enabled with a correct answer or not.
+
+After completing these steps, you successfully create an exercise for the chosen course and class.
 
 ## Example:
 Let us say you are an instructor and You want to create an exercise for the class "Technical Writing 101.
