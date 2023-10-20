@@ -46,7 +46,7 @@ Upon completing these steps, live chat will be enabled, and you can start live c
     
 3. **Live Chat:** Click on the "Live chat" button.
 
-4. **Select the student:** Choose the student you want to write to (Amal Fahad AL-sharif).
+4. **Select the student:** Choose the student you want to write to (Layan Khaled Al-Hazmi).
 
 5. **write a message:** write the message to the student in the space designated for writing (Hello).
 
