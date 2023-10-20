@@ -17,8 +17,7 @@ It requires entering valid  information such as username and password.
 
    Here are the steps to log in to your account:
 
-1. **Enter your email and password:** Provide your email and password in the required fields.
-    Check if you're a registered student: The system will verify if your entered data matches the student's information in the system.
+1. **Enter your email and password:** Provide your email and password in the required fields. The system verifies if your entered data matches the student's information in the system to check if you're a registered student.
 
 * **Note:** The password must start with a capital letter and contain numbers.
 
