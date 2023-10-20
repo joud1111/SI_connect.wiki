@@ -11,7 +11,7 @@ To complete this task, the instructor must have access to the course management 
 
 ## Steps
 
-![photo_5875394336580026808_y](https://github.com/joud1111/SI_connect/assets/147243966/e3a92282-2aaf-4bfa-9bb2-ea4a44736d89)
+![photo_5879830960487384050_y](https://github.com/joud1111/SI_connect/assets/147243966/aff30fc7-c358-4286-941c-13ca4a48b2cb)
 
 
 
