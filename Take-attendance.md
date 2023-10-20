@@ -19,8 +19,11 @@ The task involves the instructor recording and tracking the presence or lateness
   2. Choose Class:
 
      - select a specific class.
+     - Click on the "Taking attendance" button.
 
 ![photo_5866048582233211130_y](https://github.com/joud1111/SI_connect/assets/147243966/cb47ae21-4730-4a31-b4e1-9a8c795515dc)
+
+![BB1FA4C7-70D0-4219-95D6-46657023B982](https://github.com/joud1111/SI_connect/assets/132698002/d6fc2aed-470a-47fd-ada9-ab16b4d9d613)
 
 3. Set Lateness Time:
    - The instructor determines a specific time by which students are expected to arrive for a class. This helps determine whether a student is on time or late.
