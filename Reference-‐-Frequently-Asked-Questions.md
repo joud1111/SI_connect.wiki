@@ -1,4 +1,6 @@
-# Reference ‐ Frequently Asked Questions
+# Reference 
+
+## Frequently Asked Questions
 
 ##### FAQs (Frequently Asked Questions) are a compilation of commonly asked questions and their answers, providing an easily accessible and clear reference for users.
 
