@@ -26,7 +26,7 @@ This task involves setting the absence information to be visible for a specific 
 
      - Choose the “set visible” list.
 
-     - Enable the setting to make the absence information visible for the chosen class.
+     - Activate the setting to make the absence information visible for the chosen class.
 
    
 ![ACEC4E6A-8462-4374-B234-781CBE4D1266](https://github.com/joud1111/SI_connect/assets/132698002/3e5ccb1e-367f-46cb-9234-4530fb35ddb0)
