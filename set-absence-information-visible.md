@@ -53,7 +53,7 @@ This task involves setting the absence information to be visible for a specific 
 
     - Click on the "Absence information" button.
     - Choose the “set visible” list.
-    - Enable the setting to make the absence information visible for the chosen class (set visible).
+    - Enable the setting to display the absence information for the chosen class (set visible).
 
 
 
