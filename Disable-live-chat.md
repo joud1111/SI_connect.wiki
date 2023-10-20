@@ -36,7 +36,7 @@ Upon completing these steps, live chat will be disabled. you can re-enable it at
 
 3. **Live Chat:** Click on the "Live chat" button to display the students' names.
 
-4. **Disable Live Chat:** Click on the "Disable Live Chat" to deactivate live chat.
+4. **Disable Live Chat:** Click on "Disable Live Chat" to deactivate live chat.
 
 
 
