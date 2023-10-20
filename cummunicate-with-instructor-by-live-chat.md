@@ -16,7 +16,7 @@ The task involves allowing the student to live chat with the instructors.
 
 1. **Choose Course:** Select the course for which you want to communicate with its instructor.
 
-2. **Live Chat:** Click on the "Live chat" button.
+2. **Live Chat:** Click on the "Live chat" button, then you can write a message to your instructor.
 
 
 ##  **Result** 
