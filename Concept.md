@@ -10,13 +10,13 @@ Detailed Overview:
 
 What Student Instructor Connect Is:
 
-* It's like a tool that makes it simpler for students and instructors to work together.
+* It is like a tool that makes it simpler for students and instructors to work together.
 
-* It's easy to use for basic things like logging in, talking to instructors, working in groups, and finishing assignments.
+* It is easy to use for basic things like logging in, talking to instructors, working in groups, and finishing assignments.
 
 * It responds fast when you use it.
 
-* It's easy for everyone to use, and there are clear instructions for how it works.
+* It is easy for everyone to use, and there are clear instructions for how it works.
 
 * Fully accessible
 
