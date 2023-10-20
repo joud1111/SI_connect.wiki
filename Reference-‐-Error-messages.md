@@ -11,3 +11,5 @@
 * **Attendance Error:** When the instructor attendances the student by scanning his barcode, an error message will appear if the student is not registered.
 
 * **Attendance Information Access Error:** An error message may appear for students when they attempt to view attendance information. This message informs the student that they are unable to access the attendance details as it has been restricted by the instructor.
+
+ [Click Here To See All References](https://github.com/joud1111/SI_connect/wiki/Reference)
