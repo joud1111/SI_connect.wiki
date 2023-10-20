@@ -41,7 +41,7 @@ After completing these steps, you will become a member of the chosen group.
 
 3. **Join Group:** click on the "Join" button.
 
-4.(join ✓).
+4. (join ✓).
 
 
 [Click Here To Know : How To Log-in](https://github.com/joud1111/SI_connect/wiki/Log%E2%80%90in)
