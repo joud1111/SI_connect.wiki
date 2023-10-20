@@ -1,10 +1,10 @@
+# Concept
 
-
-#  Summary
+## Summary
 
 Student Instructor Connect is software that makes academic services easier for instructors and students. It provides them with tools to communicate, access learning materials, manage their classwork, and offers many other features.
 
-# Detailed overview 
+## Detailed overview 
 
 Detailed Overview:
 
@@ -50,7 +50,7 @@ What Student Instructor Connect Is:
      *   Keep a record of the attendance of students in class.
 
 
-#  Example 
+## Example 
 As an instructor, follow the smartArt to activate live chat 
 
 ![image](https://github.com/joud1111/SI_connect/blob/main/Picture3.png)
