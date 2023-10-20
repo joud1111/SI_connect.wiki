@@ -2,8 +2,7 @@
 
 ## Summary
 
-in this section you will be able to view a specific group within a course and class.
-
+In this section, you can view a specific group within a course and class.
 
 ## Prerequisites
 
