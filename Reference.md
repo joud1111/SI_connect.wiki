@@ -4,6 +4,8 @@
 
 * [Reference-Glossary](https://github.com/joud1111/SI_connect/wiki/Reference-%E2%80%90-glossary#definition-of-terms-gloassary)
 
-* [Reference-Error messages](https://github.com/joud1111/SI_connect/wiki/Reference-%E2%80%90-Error-messages)
+* [Reference-Error Messages](https://github.com/joud1111/SI_connect/wiki/Reference-%E2%80%90-Error-messages)
+
+* [Reference-Related Tasks](https://github.com/joud1111/SI_connect/wiki/Reference-%E2%80%90-Related-Tasks)
 
  If you have any problems , please email me for help: [Click here to go to the email](mailto:s444006596@st.uqu.edu.sa)
