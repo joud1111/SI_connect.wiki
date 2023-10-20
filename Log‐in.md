@@ -5,7 +5,7 @@
   
 Log-in is a process carried out by a student to access his account.
 
-This task involves the student logging in to the system. The steps include entering the email and password, checking if the student is registered in the system, checking if it's the first time logging in, displaying an error message if necessary, creating a barcode, and displaying the home page.
+This task involves the student logging in to the system. The steps include entering the email and password, checking if the student is registered in the system, checking if it is the first time logging in, displaying an error message if necessary, creating a barcode, and displaying the home page.
   
 ## **Prerequisites**
 
@@ -20,15 +20,15 @@ It requires entering valid  information such as username and password.
 
 1. **Enter your email and password:** Provide your email and password in the required fields.
 
-2. **Check if you're a registered student:** The system will verify if your entered data matches the student's information in the system.
+2. **Check if you are a registered student:** The system will verify if your entered data matches the student's information in the system.
 
-3. **Display an error message:** If the entered data doesn't match, you'll see an error message indicating that your login information is incorrect.
+3. **Display an error message:** If the entered data does not match, you will see an error message indicating that your login information is incorrect.
 
-4. **Check if it's your first time:** The system will check if this is your first time logging in.
+4. **Check if it is your first time:** The system will check if this is your first time logging in.
 
-5. **Generate a barcode:** If it's your first time, the system will create a barcode for you.
+5. **Generate a barcode:** If it is  your first time, the system will create a barcode for you.
 
-6. **Access the home page:** If it's not your first time, you'll be directed to the home page directly.
+6. **Access the home page:** If it is not your first time, you will be directed to the home page directly.
    
 ## **Result**
 
