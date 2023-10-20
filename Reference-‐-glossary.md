@@ -1,6 +1,9 @@
 # Reference
 
 ## Definition of terms (Gloassary)
+ 
+##### A glossary is a short list of specialized terms and their definitions, providing a quick reference for understanding specific terminology in a subject or field.
+
 
 1. **Instructor**: A person who teaches and provides instruction in a specific subject or field.
 
