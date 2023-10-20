@@ -18,7 +18,7 @@ You should have access to the software as an instructor.
 
 ![image](https://github.com/joud1111/SI_connect/blob/main/9C31548D-1F2D-4641-B8DA-7802E1CBB43A.jpeg)
 
-3. **Live Chat:** Look for the "Live chat" button. Click on it to display the students' names.
+3. **Live Chat:** Click on the "Live chat" button to display the students' names.
 
 ![image](https://github.com/joud1111/SI_connect/blob/main/39E19BF1-F038-49B0-B2A3-9D2043A21F6B.jpeg)
 
@@ -44,7 +44,7 @@ Upon completing these steps, live chat will be enabled, and you can start live c
 
 2. **Choose Class:** Within the selected course, go to the specific class where you wish to initiate live chat (class 4).
     
-3. **Live Chat:** Look for the "Live chat" button.
+3. **Live Chat:** Click on the "Live chat" button.
 
 4. **Select the student:** Choose the student you want to write to (Amal Fahad AL-sharif).
 
