@@ -37,7 +37,7 @@ The task involves the instructor recording and tracking the presence or lateness
    - If the barcode does not match any registered student, the system ends the process.
 
 6. Check Time and Determine Arrival Status:
-   - The system compares the current time with the lateness time specified by the instructor to determine if the student arrived on time or late. 
+   - The system compares the current time with the instructor's specified arrival time to determine if the student arrived on time or late. 
    - If the student is on time: if the current time indicates that the student arrived on time, the system moves to step 7 (set attendance).
    - If the student is late: if the current time indicates that the student arrived late, the system moves to step 8 (set late).
 
@@ -72,7 +72,7 @@ The attendance for the selected course and class session is recorded, with stude
    - If the barcode does not match any registered student, the system ends the process.
 
 6. Check Time and Determine Arrival Status:
-   - The system compares the current time with the lateness time specified by the instructor to determine if the student arrived on time or late. 
+   - The system compares the current time with the instructor's specified arrival time to determine if the student arrived on time or late. 
    - If the student is on time: if the current time indicates that the student arrived on time, the system moves to step 7 (set attendance).
    - If the student is late: if the current time indicates that the student arrived late, the system moves to step 8 (set late).
 
