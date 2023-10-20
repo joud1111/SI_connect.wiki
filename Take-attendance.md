@@ -26,7 +26,7 @@ The task involves the instructor recording and tracking the presence or lateness
    - The instructor determines a specific time by which students are expected to arrive for a class. This helps determine whether a student is on time or late.
 
 4. Scan Barcode:
-   - The instructor uses a barcode scanner to scan the barcode of a student.
+   - The instructor scans a student's barcode using a barcode scanner.
 
 ![BD2A45F5-CF28-4A64-8DA1-CAE1D5575E1B](https://github.com/joud1111/SI_connect/assets/132698002/4a76f108-6823-440d-a33c-eb091aabaa49)
 
@@ -63,7 +63,7 @@ The attendance for the selected course and class session is recorded, with stude
    - The instructor determines a specific time by which students are expected to arrive for a class. This helps determine whether a student is on time or late (8:15).
 
 4. Scan Barcode:
-   - The instructor uses a barcode scanner to scan the barcode of a student.
+   - The instructor scans a student's barcode using a barcode scanner.
 
 5. Check Barcode and Verify if Student or not:
    The system checks the scanned barcode by comparing it with the stored student information to ensure it belongs to a registered student.
