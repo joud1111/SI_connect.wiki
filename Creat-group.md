@@ -34,7 +34,7 @@ write the number of groups you want to create.
 
 ## Result
 
-you will have successfully created a new group within the chosen course and class.
+You successfully create a new group within the chosen course and class.
 
 ![photo_5866048582233211160_y](https://github.com/joud1111/SI_connect/assets/147243966/e5355049-8f9c-41a9-b7db-970c4c6ea3f0)
 
