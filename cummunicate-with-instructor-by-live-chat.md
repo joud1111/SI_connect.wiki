@@ -42,7 +42,7 @@ you want to communicate with your instructor in course (Intro to Web Development
 
 
 
-![Click here to watch the video](https://github.com/joud1111/SI_connect/assets/120459134/515d9574-5439-40f4-bd79-07c9bc6efe5f)
+[![In this video we explain how to communicate with the coach via live chat: Click here to watch the video.]](https://github.com/joud1111/SI_connect/assets/120459134/515d9574-5439-40f4-bd79-07c9bc6efe5f)
 
 
 
