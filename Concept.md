@@ -2,7 +2,7 @@
 
 ## Summary
 
-Student Instructor Connect is software that makes academic services easier for instructors and students. It provides them with tools to communicate, access learning materials, manage their classwork, and offers many other features.
+Student Instructor Connect is software that makes academic services easier for instructors and students. It provides them with tools to communicate, access learning materials, manage their classwork, and offer many other features.
 
 ## Detailed overview 
 
