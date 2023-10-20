@@ -4,7 +4,7 @@
 
 # Summary
    
-  This task provides instructions for students on how to solve an exercise.
+This task instructs students on how to solve an exercise.
     
 # Prerequisites
 
@@ -17,14 +17,14 @@ Before trying to solve the exercise, make sure you have the following:
    Follow these steps to solve an exercise:
 
 
-   1. **Choose course:** Choose the course that contains the exercise you want to solve.
+   1. **Choose course:** Select the course containing the exercise you wish to solve.
 
 
    2. **Choose exercise:** Go to the exercise section and choose the exercise you want to solve.
 
-  4. **View the exercise:** view the exercise and make sure it is completed.
+  4. **View the exercise:** Watch the exercise by clicking the "Solve  exercise" button.
 
-  3. **Solve exercise:** Read the exercise instructions carefully and understand the requirements.
+  3. **Solve exercise:** Read the exercise carefully and understand the requirements.
 
 
    5. **Send answer:** Submit your answer by clicking on the “Submit” button.
