@@ -26,7 +26,7 @@ You must have access to the software as an instructor and have a live chat activ
 
 ## **Result**
 
-Upon completing these steps, live chat will be disabled. you can re-enable it at any time by following a similar process.
+Upon completing these steps, live chat is disabled. You can re-enable it at any time by following a similar process.
 
 ## **Example**
 
