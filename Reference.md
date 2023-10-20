@@ -1,6 +1,6 @@
 # Reference 
 
-* [Reference-Frequency Asked Questions](https://github.com/joud1111/SI_connect/wiki/Reference-%E2%80%90-Frequency-Asked-Questions)
+* [Reference-Frequently Asked Questions](https://github.com/joud1111/SI_connect/wiki/Reference-%E2%80%90-Frequency-Asked-Questions)
 
 * [Reference-Summary](https://github.com/joud1111/SI_connect/wiki/Reference-%E2%80%90-summary)
 
