@@ -23,7 +23,7 @@ It requires entering valid  information such as username and password.
 
 ![53F1B88A-B921-48D8-90C0-BA4AD4EDD0C4](https://github.com/joud1111/SI_connect/assets/132698002/d00900c8-eb49-4783-87ef-24638395e022)
 
-2. **Check if you are a registered student:** The system will verify your entered data matches the student's information in the system.
+2. **Check if you are a registered student:** The system verifies that your entered data matches the student's information in the system.
 
 3. **Display an error message:** If the entered data does not match, you will see an error message indicating that your login information is incorrect.
 
