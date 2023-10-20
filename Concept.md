@@ -33,7 +33,7 @@ What Student Instructor Connect Is:
 
    * For Instructors and Students:
 
-     *   Access course materials for their classes.
+     *   Access course materials for classes.
      *   Check the list of students who are missing from the class.
      *   View assigned exercises.
 
