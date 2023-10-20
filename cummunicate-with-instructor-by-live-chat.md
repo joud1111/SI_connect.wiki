@@ -2,12 +2,12 @@
 
 ## **Summary**
 
-Communication with instructor involves two steps: choosing a course and entering a live chat for communication with the instructor. This allows individuals to select their desired course and engage in direct chat-based interaction with the instructor for guidance and support.
-
+The task involves allowing the student to live chat with the instructors.
 
 ## **Prerequisites**
 
-You should enroll in the chosen course.Upon successful enrollment, students gain access to communication channels, such as live chat to engage with instructors.
+* You must log in to your account.
+* Activate the instructor for live chat.
 
 ## **Steps**
 
@@ -25,6 +25,9 @@ The result is the ability to effectively communicate with an instructor through 
 
 ![photo_5866048582233211126_y](https://github.com/joud1111/SI_connect/assets/147243966/9655625a-a12e-4e7e-a3b8-eb524f64c330)
 
+* In this video we explain how to communicate with the coach via live chat: Click on the triangle to start the video. 
+
+[![In this video we explain how to communicate with the coach via live chat: Click here to watch the video.]](https://github.com/joud1111/SI_connect/assets/120459134/515d9574-5439-40f4-bd79-07c9bc6efe5f)
 
 ##  **Example**
 
@@ -40,9 +43,6 @@ you want to communicate with your instructor in course (Intro to Web Development
 
 [Click Here To Know : How To Solve exercise](https://github.com/joud1111/SI_connect/wiki/Solve-exercise)
 
-
-
-[![In this video we explain how to communicate with the coach via live chat: Click here to watch the video.]](https://github.com/joud1111/SI_connect/assets/120459134/515d9574-5439-40f4-bd79-07c9bc6efe5f)
 
 
 
