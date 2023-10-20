@@ -6,7 +6,7 @@ The task involves allowing the instructor to disable live chat with the students
 
 ## **Prerequisites**
 
-You should have access to the software as an instructor.
+You must have access to the software as an instructor and have a live chat active to disable it.
 
 ## **Steps**
 
