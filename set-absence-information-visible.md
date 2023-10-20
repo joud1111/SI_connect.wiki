@@ -6,7 +6,7 @@ This task involves setting the absence information to be visible for a specific 
 
 ## **Prerequisites**
 
- You should have access to the system where the absence information settings can be modified and choose a specific course.
+ You must have access to the system where the absence information settings can be modified and choose a specific course.
 
 ## **Steps**
 
