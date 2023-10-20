@@ -40,9 +40,9 @@ Upon completing these steps, live chat will be enabled, and you can start live c
 
 ## **Example**
 
-1. **Choose Course:** Begin by selecting the course where you want to activate live chat (Technical Writing).
+1. **Choose Course:** (Information theory).
 
-2. **Choose Class:** Within the selected course, go to the specific class where you wish to initiate live chat (class 4).
+2. **Choose Class:** (class 2).
     
 3. **Live Chat:** Click on the "Live chat" button.
 
