@@ -1,12 +1,14 @@
-# **Summary**
+# Task
+
+## **Summary**
 
 The task involves allowing the instructor to disable live chat with the students.
 
-# **Prerequisites**
+## **Prerequisites**
 
 You should have access to the software as an instructor.
 
-# **Steps**
+## **Steps**
 
 1. **Choose Course:** Start by selecting the course where live chat is enabled.
 
@@ -22,11 +24,11 @@ You should have access to the software as an instructor.
 
 4. **Disable Live Chat:** Click on the "Disable Live Chat" button to deactivate the live chat functionality.
 
-# **Result**
+## **Result**
 
 Upon completing these steps, live chat will be disabled. you can re-enable it at any time by following a similar process.
 
-# **Example**
+## **Example**
 
 1. **Choose Course:** Start by selecting the course where live chat is enabled((Technical Writing).
 
