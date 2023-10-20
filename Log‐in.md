@@ -5,7 +5,6 @@
   
 Log-in is a process carried out by a student to access his account.
 
-This task involves the student logging in to the system. The steps include entering the email and password, checking if the student is registered in the system, checking if it is the first time logging in, displaying an error message if necessary, creating a barcode, and displaying the home page.
   
 ## **Prerequisites**
 
@@ -19,6 +18,7 @@ It requires entering valid  information such as username and password.
    Here are the steps to log in to your account:
 
 1. **Enter your email and password:** Provide your email and password in the required fields.
+    Check if you're a registered student: The system will verify if your entered data matches the student's information in the system.
 
 * **Note:** The password must start with a capital letter and contain numbers.
 
