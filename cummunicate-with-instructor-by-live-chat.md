@@ -43,5 +43,5 @@ you want to communicate with your instructor in course (Intro to Web Development
 
 In this video we explain how to communicate with the coach via live chat
 
-https://github.com/joud1111/SI_connect/assets/120459134/94a9e58d-d7c0-45ce-8d73-dd6595934cb4
+![In this video we explain how to communicate with the coach via live chat: Click here to watch the video.](https://github.com/joud1111/SI_connect/assets/120459134/94a9e58d-d7c0-45ce-8d73-dd6595934cb4)]]
 
