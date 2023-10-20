@@ -1,12 +1,14 @@
-# **Summary**
+# Task
+
+## **Summary**
 
 The task involves allowing the instructor to activate live chat with the students.
 
-# **Prerequisites**
+## **Prerequisites**
 
 You should have access to the software as an instructor.
 
-# **Steps**
+## **Steps**
 
 1. **Choose Course:** Begin by selecting the course where you want to activate live chat.
 
@@ -32,11 +34,11 @@ You should have access to the software as an instructor.
 
 ![image](https://github.com/joud1111/SI_connect/blob/main/A702AC55-E92A-4D8B-BF44-CF0D65DCE93C.jpeg)
 
-# **Result**
+## **Result**
 
 Upon completing these steps, live chat will be enabled, and you can start live chat with students.
 
-# **Example**
+## **Example**
 
 1. **Choose Course:** Begin by selecting the course where you want to activate live chat (Technical Writing).
 
