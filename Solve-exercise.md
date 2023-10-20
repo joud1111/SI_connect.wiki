@@ -4,8 +4,7 @@
 
 # Summary
    
-  This task provides instructions for students on how to solve an exercise. The steps include selecting a course, choosing an exercise, solving the 
-  exercise, viewing the exercise, and submitting the answer.  
+  This task provides instructions for students on how to solve an exercise.
     
 # Prerequisites
 
