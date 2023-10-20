@@ -6,7 +6,7 @@ The task involves allowing the student to live chat with the instructors.
 
 ## **Prerequisites**
 
-* You must log in to your account.
+* Log in to your account.
 * Activate the instructor for live chat.
 
 ## **Steps**
@@ -14,9 +14,9 @@ The task involves allowing the student to live chat with the instructors.
 ![photo_5877646136393712445_y](https://github.com/joud1111/SI_connect/assets/147243966/b42e1585-549d-48cb-9e2d-a4aab39249c5)
 
 
-1. **Select a course that matches your interests and goals**.
+1. **Choose Course:** Select the course for which you want to communicate with its instructor.
 
-2. **Enter live chat after enrolling in the chosen course**.
+2. **Live Chat:** Click on the "Live chat" button.
 
 
 ##  **Result** 
