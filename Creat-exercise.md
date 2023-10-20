@@ -35,7 +35,7 @@ After completing these steps, you will have successfully created an exercise for
 The exercise will either have auto-correct enabled with a correct answer or not.
 
 ## Example:
-Let's say you are an instructor and You want to create an exercise for the class "Technical Writing 101.
+Let us say you are an instructor and You want to create an exercise for the class "Technical Writing 101.
 
 1. **Choose Course**:
       - Choose the (Technical Writing) course.
