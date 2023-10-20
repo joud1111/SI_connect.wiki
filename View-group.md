@@ -23,8 +23,7 @@ In this section, you can view a specific group within a course and class.
 
 ## Result:
 
-you will be able to view group within the chosen course and class.
-
+You can view a group within the chosen course and class.
 
 ## Example:
 
