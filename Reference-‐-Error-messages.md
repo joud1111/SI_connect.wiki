@@ -1,4 +1,5 @@
-# Reference ‐ Error messages
+# Reference 
+## Error messages
 ##### An error message is a brief notification displayed on the screen or within an application that informs the user about a problem or failure that has occurred.
 
 * **Live Chat Disabled Error:** When a student tries to initiate a chat with their instructor, they may see an error message stating that the live chat feature is currently disabled.
