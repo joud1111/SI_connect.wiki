@@ -29,8 +29,8 @@ Before trying to solve the exercise, make sure you have the following:
 
    5. **Send answer:** Submit your answer by clicking on the “Submit” button.
 
+![Beige and Blue Creativity Kids Infographic](https://github.com/joud1111/SI_connect/assets/120459134/b2195cf6-2c3e-4f87-9677-077b7b689d16)
 
-![صورة واتساب بتاريخ 1445-04-05 في 01 39 39_4a4a68fd](https://github.com/joud1111/SI_connect/assets/120459134/28b19164-124c-4c16-9bcb-fc640e92d7ae)
 
 # Result
 
