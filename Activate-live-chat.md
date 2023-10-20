@@ -49,3 +49,20 @@ Upon completing these steps, live chat will be enabled, and you can start live c
 5. **write a message:** write the message to the student in the space designated for writing (Hello).
 
 6. **Send message:** Press the “send” button to send the message.
+
+
+[Click Here To Know : How To Set absence information visible](https://github.com/joud1111/SI_connect/wiki/set-absence-information-visible)
+
+[Click Here To Know : How To Create group](https://github.com/joud1111/SI_connect/wiki/Creat-group)
+
+[Click Here To Know : How To View group](https://github.com/joud1111/SI_connect/wiki/View-group) 
+
+[Click Here To Know : How To Create exercise](https://github.com/joud1111/SI_connect/wiki/Creat-exercise) 
+
+[Click Here To Know : How To Upload course material](https://github.com/joud1111/SI_connect/wiki/Upload-course-material)
+
+[Click Here To Know : How To Create list](https://github.com/joud1111/SI_connect/wiki/Create-a-list)
+
+[Click Here To Know : How To Disable live chat](https://github.com/joud1111/SI_connect/wiki/Disable-live-chat)
+
+[Click Here To Know : How To Take attendance](https://github.com/joud1111/SI_connect/wiki/Take-attendance)
