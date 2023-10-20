@@ -25,14 +25,14 @@ The task is to create an exercise for a specific course and class. You have the 
 4. **Determine Auto-Correct**:
    - Decide whether you want to enable the auto-correct feature for the exercise.
    - If yes, enter the correct answer for the exercise.
-   - If no, skip to step 5.
+   - If not, proceed to step 5.
 
 5. **Create Exercise**:
-   - The exercise will be created.
+   - You will create the exercise.
 
 ## Result:
 After completing these steps, you will have successfully created an exercise for the chosen course and class.
-The exercise will either have an auto-correct feature enabled with a correct answer or will not have auto-correction.
+The exercise will either have auto-correct enabled with a correct answer or not.
 
 ## Example:
 Let's say you are an instructor and You want to create an exercise for the class "Technical Writing 101.
