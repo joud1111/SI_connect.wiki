@@ -41,7 +41,7 @@ Before trying to solve the exercise, make sure you have the following:
 
 # Example
 
-Let us go through an example to illustrate the steps:
+Let us go through an example:
 
 1. Choose the (Technical Writing) course.
 2. Choose the (exercise1 Technical Writing) section of the course and select the exercise.
