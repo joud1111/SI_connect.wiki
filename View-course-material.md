@@ -1,12 +1,14 @@
-# **Summary**
+# Task 
+
+## **Summary**
 
 The task involves displaying course material for students and instructors and downloading them if possible
 
-# **Prerequisites**
+## **Prerequisites**
 
 You must be logged into your account and have access to the course materials.
 
-# **Steps**
+## **Steps**
 
 1. **Choose Course:** Begin by selecting the course you want to access.
 
@@ -45,11 +47,11 @@ You must be logged into your account and have access to the course materials.
 
 ![image](https://github.com/joud1111/SI_connect/blob/main/8A13CAA2-D5E3-41E0-882F-A5BD65828064.jpeg)
 
-# **Result**
+## **Result**
 
 Upon completing these steps, you will have successfully viewed the course material. If you follow the download steps and the file is downloadable, it will be saved to your device.
 
-# **Example**
+## **Example**
 
 1. **Choose Course:** Log in to your account and choose the course (Technical Writing).
 
