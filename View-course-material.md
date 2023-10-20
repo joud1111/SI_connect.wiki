@@ -35,9 +35,9 @@ You must be logged into your account and have access to the course materials.
 
 ![image](https://github.com/joud1111/SI_connect/blob/main/5334B9EE-87FD-4065-BC90-AF28CAFB475E.jpeg)
 
-6. **Download option:** If you want to download the file, continue with the download steps. If not, you are done.
+6. **Download option:** to download the file, continue with the download steps.
 
-###  Download Steps (if available)
+###  Download Steps :
 
 1. **Check Can Download:** Click the "Download" option to check if downloading is possible. Some files may not be downloadable.
 
@@ -49,7 +49,7 @@ You must be logged into your account and have access to the course materials.
 
 ## **Result**
 
-Upon completing these steps, you will have successfully viewed the course material. If you follow the download steps and the file is downloadable, it will be saved to your device.
+Upon completing these steps, you will have successfully viewed the course material. When you follow the download steps and the file is downloadable, it will be saved to your device.
 
 ## **Example**
 
