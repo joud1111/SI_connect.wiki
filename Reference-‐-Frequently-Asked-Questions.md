@@ -1,3 +1,7 @@
+# Reference ‐ Frequently Asked Questions
+
+##### FAQs (Frequently Asked Questions) are a compilation of commonly asked questions and their answers, providing an easily accessible and clear reference for users.
+
 1. **What is the minimum password length required for the software?**
    - The minimum password length is eight characters. It should start with a capital letter and include numbers.
 
