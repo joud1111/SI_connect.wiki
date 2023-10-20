@@ -1,16 +1,16 @@
+## Task
 
-
-# Summary
+## Summary
    
 This task involves the instructor and student viewing an exercise. The steps include choosing the course, selecting the class, and then viewing the exercise.
   
-# Prerequisites
+## Prerequisites
 
 * Register for the chosen course
 
 * Allow watching exercises 
 
-# Steps
+## Steps
 
    Here are the general steps to view exercises:
 
@@ -25,11 +25,11 @@ This task involves the instructor and student viewing an exercise. The steps inc
 
 
 
-# Result
+## Result
 
  The instructor and student were able to  view the exercise in the course and class.
 
-# Example
+## Example
 
 1. choose the (Technical writing) course.
 2. Choose the(class 4). 
