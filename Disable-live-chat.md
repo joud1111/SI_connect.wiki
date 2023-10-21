@@ -26,13 +26,13 @@ You must have access to the software as an instructor and have a live chat activ
 
 ## **Result**
 
-Upon completing these steps, live chat is disabled. You can re-enable it at any time by following a similar process.
+Upon completing these steps, the live chat is disabled. You can re-enable it at any time by following a similar process.
 
 ## **Example**
 
-1. **Choose Course:** Start by selecting the course where live chat is enabled((Technical Writing).
+1. **Choose Course:** Start by selecting the course where live chat is enabled (Technical Writing).
 
-2. **Choose Class:** Within the selected course, go to the specific class where live chat is active(class 3).
+2. **Choose Class:** Within the selected course, go to the specific class where live chat is active (class 3).
 
 3. **Live Chat:** Click on the "Live chat" button to display the students' names.
 
