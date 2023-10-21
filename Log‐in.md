@@ -3,8 +3,7 @@
 
 ## **Summary**
   
-Log-in is a process carried out by a student to access his account.
-
+Log-in is a process carried out by a student to access their account.
   
 ## **Prerequisites**
 
