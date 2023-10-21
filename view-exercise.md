@@ -21,8 +21,8 @@ This task involves the instructor and student viewing an exercise. The steps inc
 
    3. view exercise: Click on the exercise you want to watch. 
 
-![صورة واتساب بتاريخ 1445-04-05 في 01 42 14_c1df7d85](https://github.com/joud1111/SI_connect/assets/120459134/3542bae8-27af-4761-9a29-678bb7734f71)
 
+![Pastel Colorful Illustrative Digital Marketing Infographic (1)](https://github.com/joud1111/SI_connect/assets/120459134/8b799c08-3fe9-4d30-be37-1278263f496d)
 
 
 ## Result
