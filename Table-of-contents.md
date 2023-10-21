@@ -5,7 +5,7 @@
 | Title                                 | Page |
 |---------------------------------------|------|
 | [**Concept**](https://github.com/joud1111/SI_connect/wiki/Concept) |   1   |
-| **Tasks for instructor**    |      |
+| **Tasks for instructor**       |      |
 |     [Set absence information visible](https://github.com/joud1111/SI_connect/wiki/set-absence-information-visible)   |    2  |
 |     [Create group](https://github.com/joud1111/SI_connect/wiki/Creat-group)                      |   3   |
 |     [View group](https://github.com/joud1111/SI_connect/wiki/View-group)                      |    4  |
