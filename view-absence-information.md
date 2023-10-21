@@ -43,7 +43,7 @@ The instructor and student must have a valid account.
 
 2. **view absence information:** In the course menu, click on the "Absence information" section.
 
-3. Absence information is shown to you (Total 100).
+3. You can now view the absence information, and it shows a total of 100."
 
 
  [Click Here To Know : How to View course material](https://github.com/joud1111/SI_connect/wiki/View-course-material)
