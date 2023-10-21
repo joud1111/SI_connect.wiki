@@ -21,20 +21,20 @@ You should have access to the software as an instructor.
 
 
 3. **Create Group**:
-     - locate the option (Group) then (create group).
+     - Locate the option (Group) then (create a group).
 
 ![95122D35-0EF4-4487-B9CF-208B040D5775](https://github.com/joud1111/SI_connect/assets/132698002/696eca39-55e5-4637-a66c-73f94837f9e5)
 
 ![BDFDFC88-A099-42CC-9BD3-8B0B7966B1BE](https://github.com/joud1111/SI_connect/assets/132698002/0cbb79c8-ea63-402d-a708-203aac0f17f5)
 
 
-write the number of groups you want to create.
+Write the number of groups you want to create.
 
 ![photo_5866048582233211161_y](https://github.com/joud1111/SI_connect/assets/147243966/b8d33056-91f4-402d-b3fe-4740e1324fdc)
 
 ## Result
 
-You successfully create a new group within the chosen course and class.
+You have successfully created a new group within the chosen course and class.
 
 ![photo_5866048582233211160_y](https://github.com/joud1111/SI_connect/assets/147243966/e5355049-8f9c-41a9-b7db-970c4c6ea3f0)
 
