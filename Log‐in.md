@@ -49,9 +49,9 @@ After completing the above steps, the student either successfully logs in to the
 
 2. **Check if you are a registered student:** The system verifies that your entered data matches the student's information in the system (data matches with the system information ).
 
-3. **Check if it is your first time:** The system will check if this is your first time logging in (Not the first time).
+3. **Check if it is your first time:** The system checks if this is not your first time logging in (Not the first time).
 
-4. **Access the home page:** You will be directed to the home page directly.
+4. **Access the home page:** You are directed to the home page directly.
 
 
 
