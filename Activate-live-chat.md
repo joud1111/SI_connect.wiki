@@ -10,7 +10,7 @@ You must have access to the software as an instructor and be registered for the 
 
 ## **Steps**
 
-1. **Choose Course:** Begin by selecting the course where you want to activate live chat.
+1. **Choose a Course:** Begin by selecting the course where you want to activate live chat.
 
 ![image](https://github.com/joud1111/SI_connect/blob/main/B9A7633E-AF70-40FB-9FC9-924A05B17E35.jpeg)
 
@@ -40,7 +40,7 @@ Upon completing these steps, live chat will be enabled, and you can start to liv
 
 ## **Example**
 
-1. **Choose Course:** (Information theory).
+1. **Choose a Course:** (Information theory).
 
 2. **Choose Class:** (class 2).
     
