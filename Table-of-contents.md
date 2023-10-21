@@ -1,5 +1,3 @@
-Welcome to **Student-Instructor Connect** wiki!
- 
 # Student Instructor Connect
 
 Is a user-friendly software that simplifies tasks for instructors and students. With efficient attendance management and smooth communication, it improves the learning experience.
