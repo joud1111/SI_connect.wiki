@@ -33,7 +33,7 @@ It requires entering valid  information such as username and password.
 
 ![8036B635-297C-40D3-945D-1EB2EB207C93](https://github.com/joud1111/SI_connect/assets/132698002/e0697dd6-1515-4b62-9847-f5db644849a8)
 
-6. **Access the home page:** If it is not your first time, you will be directed to the home page directly.
+6. **Access the home page:** If it is not your first time, you are directed to the home page directly.
    
 ![7B208EDC-80C5-47AC-8917-76037540047A](https://github.com/joud1111/SI_connect/assets/132698002/e72d7b5f-668c-4952-b92b-f5713d1b8e49)
 
