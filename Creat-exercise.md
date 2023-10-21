@@ -17,10 +17,10 @@ The task is to create an exercise for a specific course and class. You have the 
 1. **Choose Course**.
 
 2. **Choose Class**:
-     - select a specific class.
+     - Select a specific class.
 
 3. **Enter Question**:
-    - Enter the question for the exercise.
+    - Enter the question of the exercise.
 
 4. **Determine Auto-Correct**:
    - Decide whether you want to enable the auto-correct feature for the exercise.
