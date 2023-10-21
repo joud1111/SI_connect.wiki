@@ -12,35 +12,38 @@ The instructor and student have the necessary permissions to access absence info
 # Steps
 
 
-   1. **choose course**: Go to the Course Management section and choose the desired course.
+   1. Choose Course: Begin by selecting the course you want to access to see absence information.
 
+   * Note: Instructors should proceed to step 2, while students move directly to Step 3.
 
    2. **Choose class**: Choose the class for which you need the absence information.
 
+   3. Absence information: After selecting the course or class, click on the “Absence information” button.
 
-   3. **view absence information**: The absence records include dates and reasons.
+   * Note: Instructors should proceed to step 4. while students move directly to Step 5.
 
+   4. **view absence information**: click on the “ View course material” button and a list of student names appear. Choose the student whose absence information you want to view.
 
-   4. **check visibility**: The absence is visible to both the student and the instructor.
+   5. Absence information is shown to you. For a student, an error message appears when the teacher prevents absence information from appearing.
 
 ![1](https://github.com/joud1111/SI_connect/assets/120459134/abad1161-75cf-446b-bcec-6642cd67fe87)
 
 ![2](https://github.com/joud1111/SI_connect/assets/120459134/5d61b251-a938-40b5-b1ca-79c94f58224e)
 
 
-  
 # Result
 
  the student and the instructor can see the absence information.
 
 # Example
 
- Let us consider an example scenario where both an instructor and a student want to view absence information for the course "Technical Writing 101":
+ Let us consider an example where a student want to view absence information for the course "Technical Writing 101":
 
-1. choose course: choose the(Technical Writing) course.
-2. choose class: choose the(view absence information Technical Writing ) course(class 4).
-3. check visibility: The (student and instructor) can see information about absences.
-4. view absence information: Click on the (absences icon) to show the absence to the student and teacher.
+1. choose course: choose the(Technical Writing 101) course.
+
+2. **view absence information:** In the course menu, click on the "Absence information" section.
+
+3. Absence information is shown to you (Total 100).
 
 
  [Click Here To Know : How to View course material](https://github.com/joud1111/SI_connect/wiki/View-course-material)
