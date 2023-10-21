@@ -25,7 +25,7 @@ It requires entering valid  information such as username and password.
 
 2. **Check if you are a registered student:** The system verifies that your entered data matches the student's information in the system.
 
-3. **Display an error message:** If the entered data does not match, you will see an error message indicating that your login information is incorrect.
+3. **Display an error message:** If the entered data does not match, you see an error message indicating that your login information is incorrect.
 
 4. **Check if it is your first time:** The system will check if this is your first time logging in.
 
