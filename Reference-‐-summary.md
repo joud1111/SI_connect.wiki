@@ -20,7 +20,7 @@
 | Join group                                | By joining a group, students can actively participate in a group. |
 | Solve exercise                            | Students can solve exercises for the chosen course and class. |
 | **For Instructor and Student**        |                                                                                                                                                                                                        |
-| View course material          | Students will be able to review the course material for the chosen course and class.  |
+| View course material          | Students can review the course material for the chosen course and class.  |
 | View absence information     | Students can keep track of their attendance records.                 |
 | View exercise                | Students will be able to view the exercise for the chosen course and class.             |
 
