@@ -5,7 +5,7 @@
 | Task                          | Result                                                                                                                                                                                                 |
 | ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | **For Instructor**     |                                                                                                                                                                                                        |
-| Set Absence Information Visible | Absence Information will be visible for the selected course and class. |
+| Set Absence Information Visible | Absence Information is visible for the selected course and class. |
 | Create Group               | Successful creation of a new group within the chosen course and class. |
 | View Group                 | Instructors can see the details of the selected group. |
 | Create Exercise            | Successful creation of an exercise for the chosen course and class. |
