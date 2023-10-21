@@ -48,8 +48,12 @@ This task involves the instructor and student viewing an exercise.
 ## Example
 
 1. choose the (Technical writing) course.
+
 2. Choose the(class 4). 
-3. view  the  (Exercise 1).
+
+3. Click on the “ View Exercise” button.
+
+4. View  the  (Exercise 1).
 
 
  [Click Here To Know : How To View course material](https://github.com/joud1111/SI_connect/wiki/View-course-material)
