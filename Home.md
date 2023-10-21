@@ -1,1 +1,1 @@
-Welcome to the SI_connect wiki!
+Welcome to **Student-Instructor Connect** wiki!
