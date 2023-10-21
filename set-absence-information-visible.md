@@ -16,7 +16,7 @@ This task involves setting the absence information to be visible for a specific 
 
   2. **Choose Class**:
 
-     - select a specific class.
+     - Select a specific class.
 
 ![photo_5866048582233211130_y](https://github.com/joud1111/SI_connect/assets/147243966/cb47ae21-4730-4a31-b4e1-9a8c795515dc)
 
