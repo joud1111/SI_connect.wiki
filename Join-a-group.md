@@ -29,7 +29,7 @@ You must be logged into your account and have access to the course where the gro
 
 ##  **Result**
 
-After completing these steps, you will become a member of the chosen group.
+After completing these steps, you become a member of the chosen group.
 
 ##  **Example**
 ![image](https://github.com/joud1111/SI_connect/blob/main/Picture1.png)
