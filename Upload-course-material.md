@@ -2,7 +2,7 @@
 
 ## Summary
    
-The task of involves selecting a course and class, choosing a file, activating download (if allowed), and finally uploading the course material.
+The task of involves selecting a course and class, choosing a file,activating download (if allowed), and finally uploading the course material.
 By completing this task, the instructor successfully uploads the course material for the chosen course and class.
   
 ## Prerequisites
