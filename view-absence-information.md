@@ -12,7 +12,7 @@ The instructor and student must have a valid account and student access permissi
 # Steps
 
 
-   1. **Choose Course:** Begin by selecting the course you want to access to see absence information.
+   1. **Choose a Course:** Begin by selecting the course you want to access to see absence information.
 
    * **Note:** Instructors should proceed to step 2, while students move directly to Step 3.
 
@@ -22,7 +22,7 @@ The instructor and student must have a valid account and student access permissi
 
    * **Note:** Instructors should proceed to step 4. while students move directly to Step 5.
 
-   4. **view absence information:** click on the “ View absence information” button and a list of student names appear. Choose the student whose absence information you want to view.
+   4. **View absence information:** click on the “ View absence information” button and a list of student names appears. Choose the student whose absence information you want to view.
 
    5. Absence information is shown to you. For a student, an error message appears when the teacher prevents absence information from appearing.
 
@@ -39,9 +39,9 @@ The instructor and student must have a valid account and student access permissi
 
  Let us consider an example where a student want to view absence information for the course "Technical Writing 101":
 
-1. **choose course:** choose the(Technical Writing 101) course.
+1. **choose a course:** choose the (Technical Writing 101) course.
 
-2. **view absence information:** In the course menu, click on the "Absence information" section.
+2. **View absence information:** on the course menu, click on the "Absence information" section.
 
 3. You can now view the absence information, and it shows a total of 100."
 
