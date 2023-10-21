@@ -2,6 +2,10 @@
 
 ##### Is a user-friendly software that simplifies tasks for instructors and students. With efficient attendance management and smooth communication, it improves the learning experience.
 
+* Task for instructor: Tasks that an instructor can do in Student Instructor Connect.
+* Task for student: Tasks that students can perform in Student Instructor Connect.
+* Task for instructor and students:Tasks that help instructor to create and assign tasks to students and enable students to carry out those tasks in Student Instructor Connect.
+
 | Title                                 | Page |
 |---------------------------------------|------|
 | [**Concept**](https://github.com/joud1111/SI_connect/wiki/Concept) |   1   |
