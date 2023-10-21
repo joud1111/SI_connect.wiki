@@ -22,7 +22,7 @@ You must be logged into your account and have access to the course where the gro
 
 ![image](https://github.com/joud1111/SI_connect/blob/main/1BF21043-5ED7-44B3-AA4E-5DB086B97B23.jpeg)
 
-4. A check mark (✓) will appear to the right of the button to ensure joining.
+4. A check mark (✓) appears to the right of the button to ensure joining.
 
 
 ![image](https://github.com/joud1111/SI_connect/blob/main/DF2C838A-87ED-42E7-AE50-2115061011FC.jpeg)
