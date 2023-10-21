@@ -37,18 +37,18 @@ After completing these steps, you will have successfully created a list to help 
 
 3. **Create List:** click on  the "Create List" button. 
 
-[Click Here To Know : How To Set absence information visible](https://github.com/joud1111/SI_connect/wiki/set-absence-information-visible)
+[Click Here To Know: How To Set absence information visible](https://github.com/joud1111/SI_connect/wiki/set-absence-information-visible)
 
-[Click Here To Know : How To Create group](https://github.com/joud1111/SI_connect/wiki/Creat-group)
+[Click Here To Know: How To Create a group](https://github.com/joud1111/SI_connect/wiki/Creat-group)
 
-[Click Here To Know : How To View group](https://github.com/joud1111/SI_connect/wiki/View-group) 
+[Click Here To Know: How To Create exercise](https://github.com/joud1111/SI_connect/wiki/Creat-exercise) 
 
-[Click Here To Know : How To Create exercise](https://github.com/joud1111/SI_connect/wiki/Creat-exercise) 
+[Click Here To Know: How To View a group](https://github.com/joud1111/SI_connect/wiki/View-group) 
 
-[Click Here To Know : How To Upload course material](https://github.com/joud1111/SI_connect/wiki/Upload-course-material)
+[Click Here To Know: How To Upload course material](https://github.com/joud1111/SI_connect/wiki/Upload-course-material)
 
-[Click Here To Know : How To Activate live chat](https://github.com/joud1111/SI_connect/wiki/Activate-live-chat)
+[Click Here To Know: How To Activate live chat](https://github.com/joud1111/SI_connect/wiki/Activate-live-chat)
 
-[Click Here To Know : How To Disable live chat](https://github.com/joud1111/SI_connect/wiki/Disable-live-chat)
+[Click Here To Know: How To Disable live chat](https://github.com/joud1111/SI_connect/wiki/Disable-live-chat)
 
-[Click Here To Know : How To Take attendance](https://github.com/joud1111/SI_connect/wiki/Take-attendance)
+[Click Here To Know: How To Take attendance](https://github.com/joud1111/SI_connect/wiki/Take-attendance)
