@@ -39,7 +39,7 @@ You can view a group within the chosen course and class.
 
 [Click Here To Know: How To Set absence information visible](https://github.com/joud1111/SI_connect/wiki/set-absence-information-visible)
 
-[Click Here To Know: How To Create group](https://github.com/joud1111/SI_connect/wiki/Creat-group)
+[Click Here To Know: How To Create a group](https://github.com/joud1111/SI_connect/wiki/Creat-group)
 
 [Click Here To Know: How To Create exercise](https://github.com/joud1111/SI_connect/wiki/Creat-exercise) 
 
