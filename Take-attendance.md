@@ -18,7 +18,7 @@ The task involves the instructor recording and tracking the presence or lateness
 
   2. Choose Class:
 
-     - select a specific class.
+     - Select a specific class.
      - Click on the "Taking attendance" button.
 
 ![photo_5866048582233211130_y](https://github.com/joud1111/SI_connect/assets/147243966/cb47ae21-4730-4a31-b4e1-9a8c795515dc)
@@ -84,18 +84,18 @@ The attendance for the selected course and class session is recorded, with stude
 8. Set Late:
 The system records the student as being "late" for the selected course and class, indicating that they arrived after the specified time.  
 
-[Click Here To Know : How To Set absence information visible](https://github.com/joud1111/SI_connect/wiki/set-absence-information-visible)
+[Click Here To Know: How To Set absence information visible](https://github.com/joud1111/SI_connect/wiki/set-absence-information-visible)
 
-[Click Here To Know : How To Create group](https://github.com/joud1111/SI_connect/wiki/Creat-group)
+[Click Here To Know: How To Create a group](https://github.com/joud1111/SI_connect/wiki/Creat-group)
 
-[Click Here To Know : How To View group](https://github.com/joud1111/SI_connect/wiki/View-group) 
+[Click Here To Know: How To View a group](https://github.com/joud1111/SI_connect/wiki/View-group) 
 
-[Click Here To Know : How To Create exercise](https://github.com/joud1111/SI_connect/wiki/Creat-exercise) 
+[Click Here To Know: How To Create exercise](https://github.com/joud1111/SI_connect/wiki/Creat-exercise) 
 
-[Click Here To Know : How To Upload course material](https://github.com/joud1111/SI_connect/wiki/Upload-course-material)
+[Click Here To Know: How To Upload course material](https://github.com/joud1111/SI_connect/wiki/Upload-course-material)
 
-[Click Here To Know : How To Create list](https://github.com/joud1111/SI_connect/wiki/Create-a-list)
+[Click Here To Know: How To Create list](https://github.com/joud1111/SI_connect/wiki/Create-a-list)
 
-[Click Here To Know : How To Activate live chat](https://github.com/joud1111/SI_connect/wiki/Activate-live-chat)
+[Click Here To Know: How To Activate live chat](https://github.com/joud1111/SI_connect/wiki/Activate-live-chat)
 
-[Click Here To Know : How To Disable live chat](https://github.com/joud1111/SI_connect/wiki/Disable-live-chat)
+[Click Here To Know: How To Disable live chat](https://github.com/joud1111/SI_connect/wiki/Disable-live-chat)
