@@ -47,6 +47,8 @@ This task involves the instructor and student viewing an exercise.
 
 ## Example
 
+Let us consider an example where an instructor want to view exercise for the course "Technical Writing":
+
 1. choose the (Technical writing) course.
 
 2. Choose the(class 4). 
