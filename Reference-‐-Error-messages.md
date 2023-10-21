@@ -4,7 +4,7 @@
 
 * **Live Chat Disabled Error:** When a student tries to initiate a chat with their instructor, they may see an error message stating that the live chat feature is currently disabled.
 
-* **Registration Error:** If the student enters his email or password incorrectly, an error message will appear and he will not be able to log into his account.
+* **Registration Error:** If the student enters their email or password incorrectly, an error message appears, and they cannot log into their account.
 
 * **File Download Error:** When the student attempts to download a file from the course material, but the instructor has made the file non-downloadable, an error message will be displayed showing that the student is unable to download the file.
 
