@@ -15,7 +15,7 @@
 |     [View group](https://github.com/joud1111/SI_connect/wiki/View-group)                      |    4  |
 |     [Create exercise](https://github.com/joud1111/SI_connect/wiki/Creat-exercise)                  |   5   |
 |    [Upload course material](https://github.com/joud1111/SI_connect/wiki/Upload-course-material)            |   6   |
-|    [Create list](https://github.com/joud1111/SI_connect/wiki/Create-a-list)                      |   7   |
+|    [Create a list](https://github.com/joud1111/SI_connect/wiki/Create-a-list)                      |   7   |
 |     [Activate live chat](https://github.com/joud1111/SI_connect/wiki/Activate-live-chat)                |   8   |
 |     [Disable live chat](https://github.com/joud1111/SI_connect/wiki/Disable-live-chat)                 |     9 |
 |     [Take attendance](https://github.com/joud1111/SI_connect/wiki/Take-attendance)                  |  10    |
