@@ -40,8 +40,7 @@ It requires entering valid  information such as username and password.
 
 ## **Result**
 
-After completing the above steps, the student will either successfully log in to the system or see the home page.
-
+After completing the above steps, the student either successfully logs in to the system or sees the home page.
 
 
 ## **Example**
