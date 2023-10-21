@@ -22,7 +22,7 @@
 | **For Instructor and Student**        |                                                                                                                                                                                                        |
 | View course material          | Students can review the course material for the chosen course and class.  |
 | View absence information     | Students can keep track of their attendance records.                 |
-| View exercise                | Students will be able to view the exercise for the chosen course and class.             |
+| View exercise                | Students can view the exercise for the chosen course and class.             |
 
  [Click Here To See All References](https://github.com/joud1111/SI_connect/wiki/Reference)
 
