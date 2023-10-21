@@ -22,7 +22,7 @@ The instructor and student must have a valid account.
 
    * **Note:** Instructors should proceed to step 4. while students move directly to Step 5.
 
-   4. **view absence information:** click on the “ View course material” button and a list of student names appear. Choose the student whose absence information you want to view.
+   4. **view absence information:** click on the “ View absence information” button and a list of student names appear. Choose the student whose absence information you want to view.
 
    5. Absence information is shown to you. For a student, an error message appears when the teacher prevents absence information from appearing.
 
