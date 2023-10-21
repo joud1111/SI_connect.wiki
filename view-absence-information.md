@@ -12,16 +12,16 @@ The instructor and student have the necessary permissions to access absence info
 # Steps
 
 
-   1. choose course: Go to the Course Management section and choose the desired course.
+   1. **choose course**: Go to the Course Management section and choose the desired course.
 
 
-   2. Choose class: Choose the class for which you need the absence information.
+   2. **Choose class**: Choose the class for which you need the absence information.
 
 
-   3. view absence information: The absence records include dates and reasons.
+   3. **view absence information**: The absence records include dates and reasons.
 
 
-   4. check visibility: The absence is visible to both the student and the instructor.
+   4. **check visibility**: The absence is visible to both the student and the instructor.
 
 ![صورة واتساب بتاريخ 1445-04-04 في 19 40 19_36fc1965](https://github.com/joud1111/SI_connect/assets/120459134/8ea1e17c-6af9-4758-99bb-2e07931a5da3)
 
