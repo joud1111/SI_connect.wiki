@@ -39,7 +39,7 @@ This task involves setting the absence information to be visible for a specific 
 
 ## **Result** 
 
-Upon completing these steps, the absence information is set to be visible for the selected course and class.
+Upon completing these steps, the absence information is set to be visible to the selected course and class.
 
 ## **Example**
 
