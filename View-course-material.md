@@ -55,7 +55,7 @@ Upon completing these steps, you successfully view the course material. When you
 
 1. **Choose Course:** Log in to your account and choose the course (Technical Writing).
 
-4. **View Course Material:** In the course menu, click on the "Course Material" section. Here, you can access the file (Introduction to software documentation).
+4. **View Course Material:** on the course menu, click on the "Course Material" section. Here, you can access the file (Introduction to software documentation).
 
 5. **Download Option:** You notice a "Download" button. Click on it to save the file notes to your device for offline access.
 
