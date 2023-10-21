@@ -43,7 +43,7 @@ You must be logged into your account and have access to the course materials.
 
 ![image](https://github.com/joud1111/SI_connect/blob/main/DB0E5ED5-DA0D-4B1E-A297-ADFBE087A1E2.jpeg)
 
-2. **Download file:** Downloading is possible, The file will be saved to your device. It is not possible, you will not be able to download, and a message will appear “Download not available”.
+2. **Download file:** Downloading is possible, and the file is saved to your device. If it is not possible, a message appears saying "Download not available."
 
 ![image](https://github.com/joud1111/SI_connect/blob/main/8A13CAA2-D5E3-41E0-882F-A5BD65828064.jpeg)
 
