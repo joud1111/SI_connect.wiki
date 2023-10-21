@@ -10,7 +10,7 @@ You should have access to the software as an instructor.
 
 ## **Steps**
 
-1. **Choose Course:** Start by selecting the course where you want to create a list.
+1. **Choose a Course:** Start by selecting the course where you want to create a list.
 
 ![image](https://github.com/joud1111/SI_connect/blob/main/B9A7633E-AF70-40FB-9FC9-924A05B17E35.jpeg)
 
@@ -31,7 +31,7 @@ After completing these steps, you will have successfully created a list to help 
 ## **Example**
 ![image](https://github.com/joud1111/SI_connect/blob/main/Picture2.png)
 
-1. **Choose Course:** (Technical Writing) course.
+1. **Choose a Course:** (Technical Writing) course.
 
 2. **Choose Class:** (class 4).
 
