@@ -7,7 +7,7 @@ In this section, you can view a specific group within a course and class.
 ## Prerequisites
 
 - You should have access to the software as an instructor. 
-- there should be an existing group within the chosen course and class.
+- There should be an existing group within the chosen course and class.
 
 
 ## Steps
