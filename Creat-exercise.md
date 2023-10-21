@@ -9,7 +9,7 @@ The task is to create an exercise for a specific course and class. You have the 
 
 ## Steps:
 
-![photo_5877646136393712528_y](https://github.com/joud1111/SI_connect/assets/147243966/fd1a9176-6ca8-4aee-a206-a364008b1748)
+![photo_5879830960487384056_y](https://github.com/joud1111/SI_connect/assets/147243966/4b252f99-12e9-48d5-bf88-6e21328dd37b)
 
 
 
