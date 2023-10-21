@@ -34,5 +34,6 @@
 |   [Reference-Error messages](https://github.com/joud1111/SI_connect/wiki/Reference-%E2%80%90-Error-messages)            |   21   |
 |   [Reference-Frequently Asked Questions](https://github.com/joud1111/SI_connect/wiki/Reference-%E2%80%90-Frequently-Asked-Questions)|   22   |
 |   [Reference-Related Tasks](https://github.com/joud1111/SI_connect/wiki/Reference-%E2%80%90-Related-Tasks)             |   23   |
+|   [Reference‐interface elements](https://github.com/joud1111/SI_connect/wiki/Reference%E2%80%90interface-elements)             |   24   |
 
 
