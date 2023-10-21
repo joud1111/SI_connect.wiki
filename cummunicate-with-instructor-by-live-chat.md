@@ -33,7 +33,7 @@ You can effectively communicate with an instructor through chat.
 
 you want to communicate with your instructor in course (Intro to Web Development):
 
-1. **Choose course** (Select "Intro to Web Development" from available courses)
+1. **Choose course:** Select (Intro to Web Development) from available courses.
 
 2. **Live Chat:** Click the "Live chat" button, then you can write a message to your instructor (Hello).
 
