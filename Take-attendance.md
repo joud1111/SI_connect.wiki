@@ -88,9 +88,9 @@ The system records the student as being "late" for the selected course and class
 
 [Click Here To Know: How To Create a group](https://github.com/joud1111/SI_connect/wiki/Creat-group)
 
-[Click Here To Know: How To View a group](https://github.com/joud1111/SI_connect/wiki/View-group) 
-
 [Click Here To Know: How To Create exercise](https://github.com/joud1111/SI_connect/wiki/Creat-exercise) 
+
+[Click Here To Know: How To View a group](https://github.com/joud1111/SI_connect/wiki/View-group) 
 
 [Click Here To Know: How To Upload course material](https://github.com/joud1111/SI_connect/wiki/Upload-course-material)
 
@@ -99,3 +99,4 @@ The system records the student as being "late" for the selected course and class
 [Click Here To Know: How To Activate live chat](https://github.com/joud1111/SI_connect/wiki/Activate-live-chat)
 
 [Click Here To Know: How To Disable live chat](https://github.com/joud1111/SI_connect/wiki/Disable-live-chat)
+
