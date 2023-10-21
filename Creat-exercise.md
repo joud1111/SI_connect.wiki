@@ -45,7 +45,7 @@ Let us say you are an instructor and You want to create an exercise for the clas
 .
 
 3. **Enter Question**:
-    - Enter the question for the exercise (what is technical writing?).
+    - Enter the question of the exercise (what is technical writing?).
 
 4. **Determine Auto-Correct**:
     - Decide whether you want to enable the auto-correct feature for the exercise.
