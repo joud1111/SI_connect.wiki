@@ -48,7 +48,7 @@ Upon completing these steps, live chat will be enabled, and you can start to liv
 
 4. **Select the student:** Choose the student you want to write to (Layan Khaled Al-Hazmi).
 
-5. **write a message:** write the message to the student in the space designated for writing (Hello).
+5. **Write a message:** write the message to the student in the space designated for writing (Hello).
 
 6. **Send message:** Press the “send” button to send the message.
 
