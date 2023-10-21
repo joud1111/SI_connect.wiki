@@ -27,9 +27,9 @@ It requires entering valid  information such as username and password.
 
 3. **Display an error message:** If the entered data does not match, you see an error message indicating that your login information is incorrect.
 
-4. **Check if it is your first time:** The system will check if this is your first time logging in.
+4. **Check if it is your first time:** The system checks if this is your first time logging in.
 
-5. **Generate a barcode:** If it is  your first time, the system will create a barcode for you.
+5. **Generate a barcode:** If it is your first time, the system creates a barcode for you.
 
 ![8036B635-297C-40D3-945D-1EB2EB207C93](https://github.com/joud1111/SI_connect/assets/132698002/e0697dd6-1515-4b62-9847-f5db644849a8)
 
