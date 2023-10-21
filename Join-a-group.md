@@ -32,7 +32,8 @@ You must be logged into your account and have access to the course where the gro
 After completing these steps, you become a member of the chosen group.
 
 ##  **Example**
-![image](https://github.com/joud1111/SI_connect/blob/main/Picture1.png)
+
+![Picture4](https://github.com/joud1111/SI_connect/assets/132698002/f16ac935-acb1-44e5-bf2b-4936098fe598)
 
 1. **Choose Course:** (Technical Writing).
 
