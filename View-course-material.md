@@ -31,7 +31,7 @@ You must be logged into your account and have access to the course materials.
 
 ![image](https://github.com/joud1111/SI_connect/blob/main/E99280CC-A483-467E-9D62-467EDA882530.jpeg)
 
-5. The files will appear, choose the file you want to view.
+5. The files appear, choose the file you want to view.
 
 ![image](https://github.com/joud1111/SI_connect/blob/main/5334B9EE-87FD-4065-BC90-AF28CAFB475E.jpeg)
 
