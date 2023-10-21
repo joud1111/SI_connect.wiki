@@ -21,7 +21,7 @@ This task involves the instructor and student viewing an exercise.
 
    * **Note:** Instructors proceed to step 2, while students move directly to step 3.
 
-   2. **Choose class:** choose the specific class for which you want to view exercise.
+   2. **Choose class:** choose the specific class for which you want to view the exercise.
 
 ![094AB221-1040-462F-A38A-AE8C9E5A8EB9](https://github.com/joud1111/SI_connect/assets/132698002/4030e0ad-f21b-4897-83c2-9f8752f5ebaa)
 
@@ -31,7 +31,7 @@ This task involves the instructor and student viewing an exercise.
 
    * **Note:** Instructors proceed to step 4, while students move directly to step 5.
 
-   4. **View Exercise:** As an instructor, click on the “ View Exercise” button.
+   4. **View Exercise:** As an instructor, click on the “View Exercise” button.
 
 ![5F7557AF-65C0-462F-AECC-48F7E98915A4](https://github.com/joud1111/SI_connect/assets/132698002/d859f980-0ab8-4ae3-8a40-09c89489224c)
 
@@ -47,15 +47,15 @@ This task involves the instructor and student viewing an exercise.
 
 ## Example
 
-Let us consider an example where an instructor want to view exercise for the course "Technical Writing":
+Let us consider an example where an instructor wants to view exercise for the course "Technical Writing":
 
-1. choose the (Technical writing) course.
+1. Choose the (Technical writing) course.
 
-2. Choose the(class 4). 
+2. Choose the (class 4). 
 
 3. Click on the “ View Exercise” button.
 
-4. View  the  (Exercise 1).
+4. View  the (Exercise 1).
 
 
  [Click Here To Know : How To View course material](https://github.com/joud1111/SI_connect/wiki/View-course-material)
