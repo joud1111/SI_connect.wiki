@@ -7,7 +7,7 @@ The task is to view absence information for an instructor and a student.
 
 # Prerequisites
 
-The instructor and student must have a valid account.
+The instructor and student must have a valid account and student access permission.
 
 # Steps
 
