@@ -48,8 +48,8 @@ You have successfully created a new group within the chosen course and class.
    - Select the specific class from the (Technical Writing) course (class 4).
 
 3. **Create Group**:
-     - locate the option to create a new group (create group).
-     - write the number of groups you want to create (4 groups).
+     - Locate the option to create a new group (create a group).
+     - Write the number of groups you want to create (4 groups).
 
 
 [Click Here To Know : How To Set absence information visible](https://github.com/joud1111/SI_connect/wiki/set-absence-information-visible)
